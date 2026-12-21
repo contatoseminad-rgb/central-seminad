@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entrar · Central SEMINAD</title>
+<meta name="theme-color" content="#0b1a33">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Central SEMINAD">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="icon" href="/icone-192.png">
+<link rel="stylesheet" href="/estilo.css">
+</head>
+<body class="centro">
+  <form class="cartao login" method="post" action="/entrar">
+    <div class="marca-login"><img src="/icone-192.png" alt="">Central SEMINAD</div>
+    <p class="sub">Portal do Diretor. Digite a senha para entrar.</p>
+    <label for="senha">Senha</label>
+    <input id="senha" name="senha" type="password" autocomplete="current-password" required autofocus>
+    <p id="erro" class="erro" hidden></p>
+    <button type="submit" class="botao">Entrar</button>
+  </form>
+<script>
+  const e = new URLSearchParams(location.search).get('erro');
+  const msg = { senha: 'Senha incorreta. Tente de novo.', bloqueado: 'Muitas tentativas. Espere 15 minutos.' }[e];
+  if (msg) { const p = document.getElementById('erro'); p.textContent = msg; p.hidden = false; }
+</script>
+<script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => {});</script>
+</body>
+</html>

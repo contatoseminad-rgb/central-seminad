@@ -1,0 +1,7 @@
+node_modules
+data
+data (ja copiada para Documentos)
+dist
+.env
+SENHA-DO-PAINEL.txt
+*.zip

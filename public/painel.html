@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Central SEMINAD</title>
+<meta name="theme-color" content="#0b1a33">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Central SEMINAD">
+<link rel="icon" href="/icone-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="i-inicio" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="i-whats" viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-13.3 7.9L3 21l1.2-4.5A9 9 0 1 1 21 12z"/><path d="M9 9.5c.5 2 2.5 4 4.5 4.5l1.2-1.2 2 1-.5 1.7c-3.5.5-8-4-7.5-7.5L10.4 7l1 2z"/></symbol>
+  <symbol id="i-funcoes" viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></symbol>
+  <symbol id="i-aprovar" viewBox="0 0 24 24"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></symbol>
+  <symbol id="i-diretor" viewBox="0 0 24 24"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></symbol>
+  <symbol id="i-conexoes" viewBox="0 0 24 24"><path d="M9 7V3M15 7V3M7 7h10v4a5 5 0 0 1-10 0zM12 16v5"/></symbol>
+  <symbol id="i-livro" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></symbol>
+  <symbol id="i-registro" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></symbol>
+  <symbol id="i-ajustes" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.8 1.2V21a2 2 0 0 1-4 0v-.1a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.7 1.7 0 0 0 3 14H3a2 2 0 0 1 0-4h.1a1.7 1.7 0 0 0 1.2-2.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.7 1.7 0 0 0 10 3.1V3a2 2 0 0 1 4 0v.1a1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.4 1.9 1.7 1.7 0 0 0 1.6 1H21a2 2 0 0 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+  <symbol id="i-sair" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></symbol>
+  <symbol id="i-seta" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  <symbol id="i-pausa" viewBox="0 0 24 24"><path d="M10 4H6v16h4zM18 4h-4v16h4z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></symbol>
+  <symbol id="i-secretaria" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></symbol>
+  <symbol id="i-comercial" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+  <symbol id="i-academico" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></symbol>
+  <symbol id="i-tesouraria" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></symbol>
+  <symbol id="i-loja" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></symbol>
+  <symbol id="i-direcao" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"/></symbol>
+  <symbol id="i-celular" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></symbol>
+  <symbol id="i-funil" viewBox="0 0 24 24"><path d="M3 4h18l-7 8.5V19l-4 2v-8.5z"/></symbol>
+  <symbol id="i-recibo" viewBox="0 0 24 24"><path d="M4 2v20l3-2 3 2 3-2 3 2 3-2 1 .7V2l-1 .7L16 1l-3 2-3-2-3 2z"/><path d="M8 8h8M8 12h8M8 16h5"/></symbol>
+  <symbol id="i-nuvem" viewBox="0 0 24 24"><path d="M18 10h-1.3A7 7 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></symbol>
+</svg>
+
+<div class="app" id="app">
+  <aside class="lateral">
+    <div class="marca"><img src="/icone-192.png" alt="">Central SEMINAD</div>
+    <nav class="menu" id="menu">
+      <a href="#inicio" data-rota="inicio"><svg class="ico"><use href="#i-inicio"/></svg>Início</a>
+      <a href="#whatsapp" data-rota="whatsapp"><svg class="ico"><use href="#i-whats"/></svg>WhatsApp</a>
+      <a href="#funcoes" data-rota="funcoes"><svg class="ico"><use href="#i-funcoes"/></svg>Funções</a>
+      <a href="#aprovacoes" data-rota="aprovacoes"><svg class="ico"><use href="#i-aprovar"/></svg>Aprovações<span class="contador" id="cont-aprov"></span></a>
+      <a href="#diretor" data-rota="diretor"><svg class="ico"><use href="#i-diretor"/></svg>Precisa do Diretor<span class="contador" id="cont-dir"></span></a>
+      <a href="#agenda" data-rota="agenda"><svg class="ico"><use href="#i-direcao"/></svg>Agenda<span class="contador" id="cont-agenda"></span></a>
+      <a href="#crm" data-rota="crm"><svg class="ico"><use href="#i-comercial"/></svg>CRM<span class="contador" id="cont-tarefas"></span></a>
+      <a href="#equipe" data-rota="equipe"><svg class="ico"><use href="#i-direcao"/></svg>Equipe</a>
+      <a href="#funil" data-rota="funil"><svg class="ico"><use href="#i-funil"/></svg>Funil comercial</a>
+      <a href="#comprovantes" data-rota="comprovantes"><svg class="ico"><use href="#i-recibo"/></svg>Comprovantes<span class="contador" id="cont-comp"></span></a>
+      <a href="#contabil" data-rota="contabil"><svg class="ico"><use href="#i-tesouraria"/></svg>Contabilidade</a>
+      <a href="#loja" data-rota="loja"><svg class="ico"><use href="#i-loja"/></svg>Loja de livros<span class="contador" id="cont-pedidos"></span></a>
+      <a href="#comunicados" data-rota="comunicados"><svg class="ico"><use href="#i-secretaria"/></svg>Comunicados</a>
+      <a href="#programacao" data-rota="programacao"><svg class="ico"><use href="#i-academico"/></svg>Programação de aulas</a>
+      <a href="#documentos" data-rota="documentos"><svg class="ico"><use href="#i-livro"/></svg>Documentos</a>
+      <a href="#academico" data-rota="academico"><svg class="ico"><use href="#i-academico"/></svg>Rotinas acadêmicas</a>
+      <a href="#audios" data-rota="audios"><svg class="ico"><use href="#i-secretaria"/></svg>Áudios</a>
+      <a href="#ramais" data-rota="ramais"><svg class="ico"><use href="#i-funcoes"/></svg>Ramais</a>
+      <a href="#agentes" data-rota="agentes"><svg class="ico"><use href="#i-funcoes"/></svg>Agentes</a>
+      <a href="#conexoes" data-rota="conexoes"><svg class="ico"><use href="#i-conexoes"/></svg>Conexões</a>
+      <a href="#conhecimento" data-rota="conhecimento"><svg class="ico"><use href="#i-livro"/></svg>Conhecimento</a>
+      <a href="#registro" data-rota="registro"><svg class="ico"><use href="#i-registro"/></svg>Registro</a>
+      <a href="#ajustes" data-rota="ajustes"><svg class="ico"><use href="#i-ajustes"/></svg>Ajustes</a>
+    </nav>
+    <form class="sair" method="post" action="/sair"><button><svg class="ico"><use href="#i-sair"/></svg>Sair</button></form>
+  </aside>
+  <div class="fundo-menu" id="fundo-menu"></div>
+  <div class="principal">
+    <header class="topo">
+      <button class="abrir-menu" id="abrir-menu" aria-label="Abrir menu"><svg class="ico" style="width:26px;height:26px"><use href="#i-menu"/></svg></button>
+      <h1 id="titulo">Início</h1>
+      <div class="espaco"></div>
+      <button class="botao perigo pequeno pausa" id="btn-pausa"><svg class="ico"><use href="#i-pausa"/></svg><span class="texto-pausa">Pausar tudo</span></button>
+    </header>
+    <main class="conteudo" id="conteudo"></main>
+  </div>
+</div>
+
+<script>
+const $ = (s, el = document) => el.querySelector(s);
+const esc = (t) => String(t ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const ico = (n) => `<svg class="ico"><use href="#i-${n}"/></svg>`;
+const quando = (iso) => new Date(iso).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' });
+let R = null; // último resumo
+let rotaAtual = '';
+let timer = null;
+
+async function api(url, corpo) {
+  const r = await fetch(url, corpo === undefined ? {} : { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(corpo) });
+  if (r.status === 401) { location.href = '/entrar'; throw new Error('sessão'); }
+  const j = await r.json();
+  if (!r.ok) throw new Error(j.erro || 'Erro');
+  return j;
+}
+
+async function carregarResumo() {
+  R = await api('/api/resumo');
+  $('#cont-aprov').textContent = R.contagens.aprovacoes || '';
+  $('#cont-dir').textContent = R.contagens.diretor || '';
+  $('#cont-comp').textContent = R.contagens.comprovantes || '';
+  $('#cont-agenda').textContent = R.contagens.agenda || '';
+  $('#cont-tarefas').textContent = R.contagens.tarefas || '';
+  $('#cont-pedidos').textContent = R.contagens.pedidos || '';
+  const p = R.funcoes.pausado;
+  $('#btn-pausa').className = 'botao pequeno pausa ' + (p ? '' : 'perigo');
+  $('#btn-pausa').innerHTML = p ? `${ico('play')}<span class="texto-pausa">Retomar tudo</span>` : `${ico('pausa')}<span class="texto-pausa">Pausar tudo</span>`;
+  return R;
+}
+
+$('#btn-pausa').onclick = async () => {
+  const pausar = !R.funcoes.pausado;
+  if (pausar && !confirm('Pausar todas as funções da Central agora?')) return;
+  await api('/api/funcoes/pausar', { pausar });
+  await carregarResumo(); render();
+};
+$('#abrir-menu').onclick = () => $('#app').classList.add('menu-aberto');
+$('#fundo-menu').onclick = () => $('#app').classList.remove('menu-aberto');
+
+const TELAS = {
+  inicio: { titulo: 'Início', auto: true, render: telaInicio },
+  whatsapp: { titulo: 'WhatsApp', auto: true, render: telaWhatsapp },
+  funcoes: { titulo: 'Funções', render: telaFuncoes },
+  aprovacoes: { titulo: 'Aprovações', render: telaAprovacoes },
+  diretor: { titulo: 'Precisa do Diretor', render: telaDiretor },
+  conexoes: { titulo: 'Conexões', render: telaConexoes },
+  conhecimento: { titulo: 'Conhecimento', render: telaConhecimento },
+  registro: { titulo: 'Registro', render: telaRegistro },
+  ajustes: { titulo: 'Ajustes', render: telaAjustes },
+  celular: { titulo: 'Usar no celular', auto: true, render: telaCelular },
+  agenda: { titulo: 'Agenda do Diretor', render: telaAgenda },
+  funil: { titulo: 'Funil comercial', render: telaFunil },
+  comprovantes: { titulo: 'Comprovantes', render: telaComprovantes },
+};
+
+async function render() {
+  const [rota, arg] = (location.hash.slice(1) || 'inicio').split('/');
+  const tela = TELAS[rota] || TELAS.inicio;
+  $('#titulo').textContent = tela.titulo;
+  document.querySelectorAll('#menu a').forEach((a) => a.classList.toggle('ativo', a.dataset.rota === rota || (rota === 'dep' && a.dataset.rota === 'funcoes') || (rota === 'pessoa' && a.dataset.rota === 'crm')));
+  $('#app').classList.remove('menu-aberto');
+  if (rota === 'dep') { $('#titulo').textContent = R.funcoes.departamentos.find((d) => d.id === arg)?.nome || 'Departamento'; return telaFuncoes(arg); }
+  await tela.render(arg);
+}
+
+window.addEventListener('hashchange', () => { rotaAtual = ''; render(); });
+const LOCAL = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+setInterval(async () => {
+  if (document.hidden) return;
+  if (!LOCAL && Date.now() - (window.__ultimo || 0) < 30000) return; // pela internet: no máximo a cada 30s
+  window.__ultimo = Date.now();
+  try {
+    await carregarResumo();
+    const rota = (location.hash.slice(1) || 'inicio').split('/')[0];
+    if (TELAS[rota]?.auto && !document.activeElement?.matches('input, textarea')) render();
+  } catch {}
+}, 4000);
+
+// ---------- Início ----------
+function telaInicio() {
+  const p = R.funcoes.pausado;
+  const w = R.whatsapp, a = R.atendimento;
+  const situacaoWa = w.situacao === 'conectado' ? `WhatsApp conectado (+${esc(w.numero)})` : 'WhatsApp desconectado';
+  const modoTxt = { desligado: 'desligado', rascunho: 'em rascunho', automatico: 'automático' }[a.modo];
+  const deps = R.funcoes.departamentos.map((d) => {
+    const fs = R.funcoes.funcoes.filter((f) => f.departamento === d.id);
+    const ativas = fs.filter((f) => f.modo !== 'desligado').length;
+    return cartaoLink(`#dep/${d.id}`, d.icone, d.cor, d.nome, `${d.descricao}${ativas ? ` · ${ativas} ativa${ativas > 1 ? 's' : ''}` : ''}`);
+  }).join('');
+  $('#conteudo').innerHTML = `
+    <section class="heroi ${p ? 'pausado' : ''}">
+      <img src="/icone-192.png" alt="">
+      <div>
+        <div class="rotulo">${p ? 'CENTRAL PAUSADA' : 'PORTAL DO DIRETOR'}</div>
+        <h2>Olá, Prof. Isaías</h2>
+        <p>${p ? 'Nenhuma função está agindo. Toque em Retomar tudo quando quiser.' : `${situacaoWa} · atendimento ${modoTxt} ${({ api: 'pela API', agentes: 'pela fila de agentes', ramais: 'pelos ramais' })[R.funcoes.ajustes.cerebro] || 'pelo Plano Pro (a cada hora)'} · ${a.respostasHoje} respostas hoje`}</p>
+      </div>
+    </section>
+    ${a.ultimoErro ? `<p class="aviso">${esc(a.ultimoErro.mensagem)}</p>` : ''}
+    ${R.tunel?.erro ? `<p class="aviso">Endereço da internet: ${esc(R.tunel.erro)}</p>` : ''}
+    <h3 class="secao">Departamentos</h3>
+    <div class="grade">${deps}</div>
+    <h3 class="secao">Central</h3>
+    <div class="grade">
+      ${cartaoLink('#whatsapp', 'whats', 'verde', 'WhatsApp', w.situacao === 'conectado' ? 'Conectado e recebendo mensagens' : 'Conectar pelo QR Code')}
+      ${cartaoLink('#aprovacoes', 'aprovar', 'amarelo', 'Aprovações', R.contagens.aprovacoes ? `${R.contagens.aprovacoes} rascunho(s) esperando você` : 'Nada esperando aprovação')}
+      ${cartaoLink('#diretor', 'diretor', 'laranja', 'Precisa do Diretor', R.contagens.diretor ? `${R.contagens.diretor} pendência(s) só suas` : 'Nenhuma pendência')}
+      ${cartaoLink('#agenda', 'direcao', 'azul', 'Agenda do Diretor', R.contagens.agenda ? `${R.contagens.agenda} horário(s) para confirmar` : 'Seus horários e compromissos')}
+      ${cartaoLink('#crm', 'comercial', 'azul', 'CRM · Secretário geral', `${R.contagens.crm.total} pessoas · ${R.contagens.tarefas} tarefa(s) aberta(s)${R.contagens.crm.emAtraso ? ` · ${R.contagens.crm.emAtraso} em atraso` : ''}`)}
+      ${cartaoLink('#contabil', 'tesouraria', 'amarelo', 'Contabilidade', 'Entradas, saídas, extratos e régua de cobrança')}
+      ${cartaoLink('#loja', 'loja', 'laranja', 'Loja de livros', R.contagens.pedidos ? `${R.contagens.pedidos} pedido(s) pago(s) para enviar` : 'Catálogo, frete e links')}
+      ${cartaoLink('#funil', 'funil', 'verde', 'Funil comercial', 'Interessados, inscritos e retornos')}
+      ${cartaoLink('#comprovantes', 'recibo', 'amarelo', 'Comprovantes', R.contagens.comprovantes ? `${R.contagens.comprovantes} para conferir` : 'Nenhum para conferir')}
+      ${cartaoLink('#conexoes', 'conexoes', 'roxo', 'Conexões', 'Claude, sistemas, agendas e nuvens')}
+      ${cartaoLink('#conhecimento', 'livro', 'azul', 'Conhecimento', 'O que a Central sabe sobre o SEMINAD')}
+      ${cartaoLink('#registro', 'registro', 'cinza', 'Registro', 'Tudo o que a Central fez')}
+      ${cartaoLink('#celular', 'celular', 'azul', 'Usar no celular', 'Instalar no iPhone ou Android')}
+    </div>`;
+}
+function cartaoLink(href, icone, cor, titulo, texto) {
+  return `<a class="cartao-link" href="${href}"><div class="bolha c-${cor}">${ico(icone)}</div><div><b>${esc(titulo)}</b><span>${esc(texto)}</span></div><span class="seta">${ico('seta')}</span></a>`;
+}
+
+// ---------- WhatsApp ----------
+function telaWhatsapp() {
+  const w = R.whatsapp;
+  const selo = { desconectado: ['Desconectado', 'cinza'], conectando: ['Conectando...', 'amarelo'], aguardando_qr: ['Aguardando leitura do QR Code', 'amarelo'], aguardando_codigo: ['Aguardando o código no celular', 'amarelo'], conectado: ['Conectado', 'verde'] }[w.situacao] || [w.situacao, 'cinza'];
+  let corpo = '';
+  if (w.situacao === 'desconectado') corpo = `
+      <p><b>No computador:</b> clique e escaneie o QR Code com o celular do SEMINAD.</p>
+      <button class="botao" id="btn-qr">Conectar com QR Code</button>
+      <hr style="border:0;border-top:1px solid var(--borda);margin:20px 0">
+      <p><b>Pelo celular:</b> digite o número que vai ser conectado e receba um código.</p>
+      <div class="linha"><input id="numero" type="tel" inputmode="tel" placeholder="Ex.: 17 99126-6841"><button class="botao" id="btn-cod">Gerar código</button></div>
+      <p class="erro" id="erro-cod"></p>`;
+  if (w.situacao === 'aguardando_qr' && w.qr) corpo = `<img class="qr" src="${w.qr}" alt="QR Code"><ol class="passos"><li>Abra o WhatsApp no celular do SEMINAD.</li><li>Vá em <b>Dispositivos conectados</b> e toque em <b>Conectar um dispositivo</b>.</li><li>Aponte a câmera para este QR Code.</li></ol>`;
+  if (w.situacao === 'aguardando_codigo') corpo = `<div class="codigo">${esc(w.codigo)}</div><ol class="passos"><li>No WhatsApp, vá em <b>Dispositivos conectados</b> e toque em <b>Conectar um dispositivo</b>.</li><li>Toque em <b>Conectar com número de telefone</b> e digite o código.</li></ol>`;
+  if (w.situacao === 'conectado') corpo = `<p>O número <b>+${esc(w.numero)}</b> está conectado. As mensagens novas já chegam à Central.</p><button class="botao secundario" id="btn-desc">Desconectar este número</button>`;
+  if (w.situacao === 'conectando') corpo = `<p class="sub">Conectando ao WhatsApp, aguarde alguns segundos...</p>`;
+  $('#conteudo').innerHTML = `
+    <div class="dupla">
+      <div class="cartao"><h4>Conexão</h4><p><span class="selo ${selo[1]}">${selo[0]}</span></p>${corpo}${w.erro ? `<p class="erro">${esc(w.erro)}</p>` : ''}</div>
+      <div class="cartao"><h4>Conector do Claude</h4><p class="sub">Para comandar a Central conversando comigo no Claude. Cole este endereço em Configurações > Conectores > Adicionar conector personalizado.</p>
+        <div class="linha"><input id="mcp" readonly value="${esc(R.claude.endereco || 'Gerando endereço...')}"><button class="botao" id="btn-copiar">Copiar</button></div>
+        ${R.claude.aviso ? `<p class="aviso" style="margin-top:10px">${esc(R.claude.aviso)}</p>` : ''}
+        <p class="aviso" style="margin-top:10px">Este endereço funciona como uma senha. Não compartilhe.</p></div>
+    </div>`;
+  $('#btn-qr') && ($('#btn-qr').onclick = async () => { await api('/api/whatsapp/conectar', {}); await carregarResumo(); render(); });
+  $('#btn-cod') && ($('#btn-cod').onclick = async () => { try { await api('/api/whatsapp/codigo', { numero: $('#numero').value }); await carregarResumo(); render(); } catch (e) { $('#erro-cod').textContent = e.message; } });
+  $('#btn-desc') && ($('#btn-desc').onclick = async () => { if (!confirm('Desconectar o WhatsApp da Central?')) return; await api('/api/whatsapp/desconectar', {}); await carregarResumo(); render(); });
+  $('#btn-copiar').onclick = async () => { try { await navigator.clipboard.writeText($('#mcp').value); } catch { $('#mcp').select(); document.execCommand('copy'); } $('#btn-copiar').textContent = 'Copiado!'; };
+}
+
+// ---------- Funções ----------
+function telaFuncoes(dep) {
+  const F = R.funcoes;
+  const deps = dep ? F.departamentos.filter((d) => d.id === dep) : F.departamentos;
+  const avisoChave = !R.atendimento.temChave && R.funcoes.ajustes.cerebro === 'api' ? `<p class="aviso">Para qualquer função agir, conecte primeiro a chave do Claude em <a href="#conexoes">Conexões</a>.</p>` : '';
+  $('#conteudo').innerHTML = `${avisoChave}
+    <p class="sub">Cada função tem três posições: <b>Desligada</b>, <b>Rascunho</b> (a Central prepara e você aprova em Aprovações) ou <b>Automática</b> (age sozinha).</p>
+    ${deps.map((d) => `<div class="cartao"><h4>${esc(d.nome)}</h4><p class="sub">${esc(d.descricao)}</p>
+      ${{ direcao: '<a class="botao secundario pequeno" href="#agenda">Abrir a Agenda</a>', comercial: '<a class="botao secundario pequeno" href="#funil">Abrir o Funil</a>', tesouraria: '<a class="botao secundario pequeno" href="#comprovantes">Abrir os Comprovantes</a>' }[d.id] || ''}
+      ${F.funcoes.filter((f) => f.departamento === d.id).map((f) => `
+        <div class="funcao"><div><b>${esc(f.nome)}</b><div class="sub" style="margin:2px 0 0">${esc(f.descricao)}</div></div>
+        ${f.pronta ? `<div class="seletor" data-id="${f.id}">${['desligado', 'rascunho', 'automatico'].map((m) => `<button data-modo="${m}" class="${f.modo === m ? 'ativo' : ''}">${{ desligado: 'Desligada', rascunho: 'Rascunho', automatico: 'Automática' }[m]}</button>`).join('')}</div>`
+          : `<span class="travada">Em construção · Etapa ${f.etapa}</span>`}</div>`).join('')}</div>`).join('')}`;
+  document.querySelectorAll('.seletor button').forEach((b) => (b.onclick = async () => {
+    const id = b.parentElement.dataset.id, modo = b.dataset.modo;
+    if (modo === 'automatico' && !confirm('Deixar esta função agindo sozinha?')) return;
+    try { await api('/api/funcoes/modo', { id, modo }); await carregarResumo(); render(); } catch (e) { alert(e.message); }
+  }));
+}
+
+// ---------- Aprovações ----------
+async function telaAprovacoes() {
+  const lista = await api('/api/aprovacoes');
+  $('#conteudo').innerHTML = `<div class="cartao"><h4>Rascunhos esperando você</h4><p class="sub">Ajuste o texto se quiser e toque em Enviar. O que você descartar não é enviado.</p>
+    ${lista.length ? lista.map((a) => `<div class="item" style="display:block"><b>${esc(a.nome || a.contato.split('@')[0])}</b> <span class="sub">· ${quando(a.criado)}</span>
+      ${a.motivo ? `<div class="aviso" style="margin-top:6px">${esc(a.motivo)}</div>` : ''}
+      <textarea data-id="${a.id}">${esc(a.texto)}</textarea>
+      <div class="acoes"><button class="botao pequeno" data-enviar="${a.id}">Enviar</button><button class="botao secundario pequeno" data-desc="${a.id}">Descartar</button></div></div>`).join('')
+      : '<div class="vazio">Nada esperando aprovação.</div>'}</div>`;
+  document.querySelectorAll('[data-enviar]').forEach((b) => (b.onclick = async () => {
+    b.disabled = true;
+    try { await api('/api/aprovacoes/enviar', { id: b.dataset.enviar, texto: $(`textarea[data-id="${b.dataset.enviar}"]`).value }); } catch (e) { alert(e.message); }
+    await carregarResumo(); render();
+  }));
+  document.querySelectorAll('[data-desc]').forEach((b) => (b.onclick = async () => { await api('/api/aprovacoes/descartar', { id: b.dataset.desc }); await carregarResumo(); render(); }));
+}
+
+// ---------- Precisa do Diretor ----------
+async function telaDiretor() {
+  const lista = await api('/api/diretor');
+  $('#conteudo').innerHTML = `<div class="cartao"><h4>Só você resolve</h4><p class="sub">A Central parou de responder nestas conversas. Responda pelo WhatsApp e depois marque como resolvida para a Central voltar a atender a pessoa.</p>
+    ${lista.length ? lista.map((d) => `<div class="item"><div><b>${esc(d.nome || d.contato.split('@')[0])}</b><div>${esc(d.resumo)}</div><div class="sub" style="margin:0">${esc(d.departamento)} · ${quando(d.criado)}</div></div>
+      <button class="botao secundario pequeno" data-res="${d.id}">Resolvida</button></div>`).join('') : '<div class="vazio">Nenhuma pendência. Bom trabalho!</div>'}</div>`;
+  document.querySelectorAll('[data-res]').forEach((b) => (b.onclick = async () => { await api('/api/diretor/resolver', { id: b.dataset.res }); await carregarResumo(); render(); }));
+}
+
+// ---------- Conexões ----------
+async function telaConexoes() {
+  const C = await api('/api/conexoes');
+  $('#conteudo').innerHTML = `<p class="sub">As chaves ficam guardadas só no servidor da Central. Aqui aparece apenas o final de cada uma.</p>
+    <div class="grade">${C.conexoes.map((c) => `<div class="cartao" style="margin:0">
+      <div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><h4>${esc(c.nome)}</h4>
+      ${c.conectado ? '<span class="selo verde">Conectado</span>' : c.rotulo ? `<span class="selo cinza">${esc(c.rotulo)}</span>` : '<span class="selo amarelo">Falta conectar</span>'}</div>
+      <p class="sub">${esc(c.descricao)}</p>
+      ${c.campos.length ? c.campos.map((f) => `<label>${esc(f.rotulo)}${f.salvo ? ` <span class="sub">(salvo ${esc(f.salvo)})</span>` : ''}</label>
+        <input data-con="${c.id}" data-campo="${f.id}" ${f.secreto ? 'type="password" autocomplete="off"' : ''} placeholder="${esc(f.dica || '')}" value="${esc(f.valor)}">`).join('')
+        + `<div class="acoes" style="margin-top:10px"><button class="botao pequeno" data-salvar="${c.id}">Salvar</button>${c.conectado ? `<button class="botao secundario pequeno" data-remover="${c.id}">Remover</button>` : ''}</div>`
+        : ''}
+    </div>`).join('')}</div>
+    <div class="cartao" style="margin-top:16px"><h4>Nuvens e links de consulta</h4><p class="sub">Links que o atendente pode enviar quando pedirem (material de apoio, grade do curso, área do aluno, vídeos, pastas). Um por linha: nome | link</p>
+      <textarea id="nuvens" placeholder="Regimento | https://drive.google.com/...">${esc(C.nuvens.map((n) => `${n.nome} | ${n.url}`).join('\n'))}</textarea>
+      <button class="botao pequeno" id="btn-nuvens" style="margin-top:8px">Salvar links</button></div>`;
+  document.querySelectorAll('[data-salvar]').forEach((b) => (b.onclick = async () => {
+    const id = b.dataset.salvar, campos = {};
+    document.querySelectorAll(`[data-con="${id}"]`).forEach((i) => (campos[i.dataset.campo] = i.value));
+    try { await api('/api/conexoes/salvar', { id, campos }); await carregarResumo(); render(); } catch (e) { alert(e.message); }
+  }));
+  document.querySelectorAll('[data-remover]').forEach((b) => (b.onclick = async () => { if (!confirm('Remover esta conexão?')) return; await api('/api/conexoes/remover', { id: b.dataset.remover }); render(); }));
+  $('#btn-nuvens').onclick = async () => {
+    const nuvens = $('#nuvens').value.split('\n').map((l) => l.split('|')).filter((p) => p.length >= 2).map(([nome, ...u]) => ({ nome: nome.trim(), url: u.join('|').trim() }));
+    await api('/api/conexoes/nuvens', { nuvens }); render();
+  };
+}
+
+// ---------- Conhecimento ----------
+async function telaConhecimento() {
+  const { texto } = await api('/api/conhecimento');
+  $('#conteudo').innerHTML = `<div class="cartao"><h4>O que a Central sabe</h4><p class="sub">Preços, regras, links e o jeito de responder. Mudou algo no SEMINAD? Altere aqui e salve. A versão anterior fica guardada.</p>
+    <textarea class="editor" id="conh">${esc(texto)}</textarea>
+    <div class="acoes" style="margin-top:10px"><button class="botao" id="btn-conh">Salvar</button><span class="sub" id="ok-conh"></span></div></div>`;
+  $('#btn-conh').onclick = async () => { try { await api('/api/conhecimento', { texto: $('#conh').value }); $('#ok-conh').textContent = 'Salvo!'; } catch (e) { alert(e.message); } };
+}
+
+// ---------- Registro ----------
+async function telaRegistro() {
+  const busca = sessionStorage.getItem('busca') || '';
+  const lista = await api('/api/registro?busca=' + encodeURIComponent(busca));
+  $('#conteudo').innerHTML = `<div class="cartao"><div class="linha"><input id="busca" placeholder="Buscar no registro" value="${esc(busca)}"><button class="botao" id="btn-busca">Buscar</button></div>
+    <table class="registro" style="margin-top:12px"><tr><th>Quando</th><th>Departamento</th><th>O que aconteceu</th></tr>
+    ${lista.map((e) => `<tr><td>${quando(e.quando)}</td><td>${esc(e.departamento)}</td><td><b>${esc(e.acao)}</b>${e.contato ? ` · ${esc(e.contato)}` : ''}<div class="sub" style="margin:0">${esc(e.detalhe)}</div></td></tr>`).join('') || '<tr><td colspan="3" class="vazio">Nada registrado ainda.</td></tr>'}</table></div>`;
+  $('#btn-busca').onclick = () => { try { sessionStorage.setItem('busca', $('#busca').value); } catch {} render(); };
+}
+
+// ---------- Ajustes ----------
+function telaAjustes() {
+  const a = R.funcoes.ajustes;
+  $('#conteudo').innerHTML = `<div class="cartao"><h4>Como a Central trabalha</h4>
+    <label>Cérebro do atendimento</label><select id="cerebro">
+      <option value="pro">Plano Pro do Claude: responde a cada hora, sem custo extra</option>
+      <option value="api">API do Claude: responde na hora (usa créditos)</option>
+      <option value="agentes">Fila de agentes: até 3 agentes de IAs diferentes, um cobrindo o outro (menu Agentes)</option>
+      <option value="ramais">Ramais: recepção + um agente para cada departamento (menu Ramais)</option></select>
+    <p class="sub" style="margin-top:6px">No Plano Pro, quem atende é a tarefa agendada no Claude, pelo conector. Áudios continuam usando a chave da OpenAI.</p>
+    <label>Qualidade das respostas (só no cérebro API)</label><select id="modelo">
+      <option value="claude-sonnet-5-5">Sonnet (recomendado)</option><option value="claude-haiku-5-5">Haiku (mais barato e rápido)</option><option value="claude-opus-5-5">Opus (mais caprichado e mais caro)</option></select>
+    <label>Quando alguém da equipe responde uma conversa, a Central fica em silêncio nela por (horas)</label><input id="silencio" type="number" min="0" max="168" value="${a.horasSilencio}">
+    <label>Limite de respostas por dia (controle de gastos)</label><input id="limite" type="number" min="1" value="${a.limiteDiario}">
+    <label>Mensagens por iniciativa da Central (retornos, lembretes, cobranças) só entre</label>
+    <div class="linha"><input id="hini" type="number" min="0" max="23" value="${a.horaInicio ?? 8}"><span>h e</span><input id="hfim" type="number" min="1" max="24" value="${a.horaFim ?? 20}"><span>h</span></div>
+    <label>Dias sem nenhuma mensagem por iniciativa da Central</label>
+    <div class="linha" style="flex-wrap:wrap;gap:12px">${['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'].map((n, i) => `<label style="margin:0;display:flex;gap:6px;align-items:center;color:var(--texto)"><input type="checkbox" class="dse" value="${i}" style="width:auto" ${(a.diasSemEnvio || [0]).includes(i) ? 'checked' : ''}>${n}</label>`).join('')}</div>
+    <label>Seu WhatsApp pessoal (para o resumo das 7h)</label><input id="wdir" type="tel" value="${esc(a.whatsappDiretor)}" placeholder="17 9....">
+    <label>Nunca responder estes contatos (números com DDD ou nomes, um por linha): família, pastores, fornecedores</label><textarea id="ign">${esc(a.ignorados)}</textarea>
+    <div class="acoes" style="margin-top:12px"><button class="botao" id="btn-aj">Salvar ajustes</button><span class="sub" id="ok-aj"></span></div></div>
+    <div class="cartao"><h4>Prévia do resumo das 7h</h4><p class="sub">É isto que chega no seu WhatsApp pessoal todo dia às 7h, quando a função estiver ligada em Direção.</p>
+    <button class="botao secundario pequeno" id="btn-prev">Ver prévia</button><pre id="prev" style="white-space:pre-wrap;font-family:inherit;margin-top:10px"></pre></div>
+    <div class="cartao"><h4>Cópia de segurança</h4><p class="sub">Guarda tudo da Central num arquivo só: WhatsApp conectado, senha, chaves, CRM, agenda e histórico. Serve para levar a Central do PC para a nuvem sem reconectar nada.</p>
+    <div class="acoes"><a class="botao pequeno" href="/api/backup">Baixar cópia de segurança</a>
+    <label class="botao secundario pequeno" style="margin:0;cursor:pointer">Restaurar cópia<input type="file" id="arq-backup" accept=".zip" hidden></label></div>
+    <p class="sub" style="margin-top:8px">Restaurar substitui os dados desta Central pelos da cópia e reinicia sozinha. Antes de restaurar na nuvem, feche a Central do PC.</p></div>`;
+  $('#arq-backup').onchange = async (e) => {
+    const f = e.target.files[0]; if (!f) return;
+    if (!confirm('Substituir os dados desta Central pelos da cópia? A Central vai reiniciar.')) return;
+    const r = await fetch('/api/backup/restaurar', { method: 'POST', headers: { 'Content-Type': 'application/zip' }, body: f });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok) return alert(j.erro || 'Não consegui restaurar.');
+    alert('Pronto! A Central está reiniciando com os seus dados. Espere 1 minuto e entre de novo com a sua senha de sempre.');
+    setTimeout(() => location.reload(), 60000);
+  };
+  $('#btn-prev').onclick = async () => { $('#prev').textContent = (await api('/api/resumo-diario')).texto; };
+  $('#modelo').value = a.modelo;
+  $('#cerebro').value = a.cerebro || 'pro';
+  $('#btn-aj').onclick = async () => {
+    await api('/api/ajustes', { cerebro: $('#cerebro').value, modelo: $('#modelo').value, horasSilencio: Number($('#silencio').value), limiteDiario: Number($('#limite').value), whatsappDiretor: $('#wdir').value, ignorados: $('#ign').value,
+      horaInicio: Number($('#hini').value), horaFim: Number($('#hfim').value), diasSemEnvio: [...document.querySelectorAll('.dse:checked')].map((c) => Number(c.value)) });
+    await carregarResumo(); $('#ok-aj').textContent = 'Salvo!';
+  };
+}
+
+// ---------- Celular ----------
+function telaCelular() {
+  const c = R.celular;
+  $('#conteudo').innerHTML = `<div class="cartao"><h4>Instalar a Central no celular</h4>
+    ${c.endereco ? `<p class="sub">No computador, aponte a câmera do celular para este código.</p><img class="qr" style="width:220px;height:220px" src="${c.qr}" alt="QR Code">` : '<p class="aviso">O endereço público ainda está sendo gerado. Aguarde alguns segundos.</p>'}
+    <ol class="passos"><li><b>iPhone (Safari):</b> toque em Compartilhar e depois em <b>Adicionar à Tela de Início</b>.</li><li><b>Android (Chrome):</b> toque nos três pontinhos e depois em <b>Instalar aplicativo</b>.</li></ol></div>`;
+}
+
+
+// ---------- Agenda ----------
+async function telaAgenda() {
+  const A = await api('/api/agenda');
+  const linhaDisp = (f = { dia: 1, inicio: '09:00', fim: '12:00', tipo: 'ambos' }) => `<div class="linha disp" style="margin-bottom:8px;flex-wrap:wrap">
+    <select class="d-dia" style="width:auto">${A.dias.map((n, i) => `<option value="${i}" ${f.dia === i ? 'selected' : ''}>${n}</option>`).join('')}</select>
+    <input class="d-ini" type="time" value="${f.inicio}" style="width:auto"><span>até</span><input class="d-fim" type="time" value="${f.fim}" style="width:auto">
+    <select class="d-tipo" style="width:auto">${['ambos', 'presencial', 'virtual'].map((t) => `<option value="${t}" ${f.tipo === t ? 'selected' : ''}>${{ ambos: 'Presencial ou virtual', presencial: 'Só presencial', virtual: 'Só virtual' }[t]}</option>`).join('')}</select>
+    <button class="botao secundario pequeno d-del">Remover</button></div>`;
+  const comp = A.compromissos.map((c) => `<div class="item"><div><b>${quando(c.inicio)}</b> · ${esc(c.nome || c.contato.split('@')[0])}
+      <div>${esc(c.assunto)} · ${c.tipo === 'virtual' ? 'virtual' : 'presencial'}</div>
+      <span class="selo ${c.status === 'confirmado' ? 'verde' : 'amarelo'}">${c.status === 'confirmado' ? 'Confirmado' : 'Aguardando sua confirmação'}</span></div>
+      <div class="acoes">${c.status === 'pendente' ? `<button class="botao pequeno" data-conf="${c.id}">Confirmar</button>` : ''}<button class="botao secundario pequeno" data-canc="${c.id}">Cancelar</button></div></div>`).join('');
+  $('#conteudo').innerHTML = `
+    <div class="cartao"><h4>Compromissos</h4><p class="sub">Marcados pela Central no WhatsApp. Ao confirmar ou cancelar, a pessoa recebe o aviso na hora.</p>${comp || '<div class="vazio">Nenhum compromisso marcado.</div>'}</div>
+    <div class="cartao"><h4>Horários em que você atende</h4><p class="sub">A Central só oferece horários dentro destas faixas.</p>
+      <div id="disp">${(A.disponibilidade.length ? A.disponibilidade : []).map(linhaDisp).join('')}</div>
+      <button class="botao secundario pequeno" id="add-disp">+ Adicionar faixa</button>
+      <div class="dupla" style="margin-top:12px">
+        <div><label>Duração de cada atendimento</label><select id="dur">${[15, 20, 30, 45, 60, 90].map((m) => `<option value="${m}" ${A.duracaoMin === m ? 'selected' : ''}>${m} minutos</option>`).join('')}</select></div>
+        <div><label>Antecedência mínima (horas)</label><input id="ant" type="number" min="0" value="${A.antecedenciaHoras}"></div>
+      </div>
+      <label>Local do atendimento presencial</label><input id="local" value="${esc(A.localPresencial)}">
+      <label>Link fixo das reuniões virtuais (Google Meet, Zoom...)</label><input id="link" value="${esc(A.linkVirtual)}" placeholder="https://meet.google.com/...">
+      <div class="acoes" style="margin-top:12px"><button class="botao" id="salvar-ag">Salvar horários</button><span class="sub" id="ok-ag"></span></div></div>
+    <div class="cartao"><h4>Ver no iPhone ou no Google Agenda</h4><p class="sub">Assine este calendário uma vez e os compromissos da Central aparecem sozinhos na sua agenda.</p>
+      <div class="linha"><input id="ics" readonly value="${esc(A.assinatura || '')}"><button class="botao" id="copiar-ics">Copiar</button></div>
+      <ol class="passos"><li><b>iPhone:</b> Ajustes > Calendário > Contas > Adicionar Conta > Outra > Adicionar Calendário Assinado, e cole o endereço.</li>
+      <li><b>Google Agenda (no computador):</b> Outras agendas > + > Do URL, e cole o endereço.</li></ol>
+      ${R.claude.aviso ? '<p class="aviso">Enquanto a Central roda no PC, este endereço muda a cada reinício. Com o endereço fixo, você assina uma vez só.</p>' : ''}</div>`;
+  $('#add-disp').onclick = () => $('#disp').insertAdjacentHTML('beforeend', linhaDisp());
+  $('#disp').onclick = (e) => { if (e.target.classList.contains('d-del')) e.target.closest('.disp').remove(); };
+  $('#salvar-ag').onclick = async () => {
+    const disponibilidade = [...document.querySelectorAll('.disp')].map((l) => ({ dia: Number($('.d-dia', l).value), inicio: $('.d-ini', l).value, fim: $('.d-fim', l).value, tipo: $('.d-tipo', l).value }));
+    await api('/api/agenda', { disponibilidade, duracaoMin: Number($('#dur').value), antecedenciaHoras: Number($('#ant').value), localPresencial: $('#local').value, linkVirtual: $('#link').value });
+    $('#ok-ag').textContent = 'Salvo!';
+  };
+  $('#copiar-ics').onclick = async () => { try { await navigator.clipboard.writeText($('#ics').value); } catch { $('#ics').select(); document.execCommand('copy'); } $('#copiar-ics').textContent = 'Copiado!'; };
+  document.querySelectorAll('[data-conf]').forEach((b) => (b.onclick = async () => { await api('/api/agenda/compromisso', { id: b.dataset.conf, status: 'confirmado' }); await carregarResumo(); render(); }));
+  document.querySelectorAll('[data-canc]').forEach((b) => (b.onclick = async () => { if (!confirm('Cancelar este compromisso? A pessoa será avisada.')) return; await api('/api/agenda/compromisso', { id: b.dataset.canc, status: 'cancelado' }); await carregarResumo(); render(); }));
+}
+
+// ---------- Funil ----------
+async function telaFunil() {
+  const F = await api('/api/funil');
+  const ordem = ['interessado', 'conversando', 'inscrito', 'matriculado', 'aluno', 'perdido'];
+  $('#conteudo').innerHTML = `<p class="sub">A Central coloca cada pessoa na etapa certa durante a conversa. Quem está em Interessado ou Conversando e para de responder recebe um retorno em 2 e em 7 dias, só nos dias e horários permitidos em Ajustes.</p>
+    <div class="grade">${ordem.map((e) => { const lista = F.contatos.filter((c) => c.etapa === e); return `<div class="cartao" style="margin:0"><h4>${esc(F.etapas[e])} <span class="selo cinza">${lista.length}</span></h4>
+      ${lista.slice(0, 30).map((c) => `<div class="item"><div><b>${esc(c.nome || c.contato.split('@')[0])}</b><div class="sub" style="margin:0">${esc(c.obs)}${c.retornos.d2 ? ' · retorno 2d enviado' : ''}${c.retornos.d7 ? ' · retorno 7d enviado' : ''}</div></div>
+        <select data-mover="${esc(c.contato)}" style="width:auto">${ordem.map((o) => `<option value="${o}" ${o === e ? 'selected' : ''}>${esc(F.etapas[o])}</option>`).join('')}</select></div>`).join('') || '<div class="vazio">Ninguém aqui.</div>'}</div>`; }).join('')}</div>`;
+  document.querySelectorAll('[data-mover]').forEach((s) => (s.onchange = async () => { await api('/api/funil/mover', { contato: s.dataset.mover, etapa: s.value }); render(); }));
+}
+
+// ---------- Comprovantes ----------
+async function telaComprovantes() {
+  const lista = await api('/api/comprovantes');
+  const selo = { a_conferir: ['Para conferir', 'amarelo'], confirmado: ['Baixa confirmada', 'verde'], descartado: ['Descartado', 'cinza'] };
+  $('#conteudo').innerHTML = `<div class="cartao"><h4>Comprovantes recebidos no WhatsApp</h4><p class="sub">A Central lê o valor, a data e o pagador. Confira no banco e confirme a baixa. A Central nunca diz ao aluno que o pagamento foi confirmado: isso é com você.</p>
+    ${lista.map((c) => `<div class="item"><div><b>${esc(c.valor || 'Valor não lido')}</b> · ${esc(c.data)} · ${esc(c.nome || c.contato.split('@')[0])}
+      <div class="sub" style="margin:0">Pagador: ${esc(c.pagador || '?')} · Recebedor: ${esc(c.recebedor || '?')} ${c.banco ? '· ' + esc(c.banco) : ''} · chegou em ${quando(c.recebidoEm)}</div>
+      <span class="selo ${selo[c.status][1]}">${selo[c.status][0]}</span></div>
+      ${c.status === 'a_conferir' ? `<div class="acoes"><button class="botao pequeno" data-ok="${c.id}">Confirmar baixa</button><button class="botao secundario pequeno" data-nao="${c.id}">Descartar</button></div>` : ''}</div>`).join('') || '<div class="vazio">Nenhum comprovante recebido ainda.</div>'}</div>`;
+  document.querySelectorAll('[data-ok]').forEach((b) => (b.onclick = async () => { await api('/api/comprovantes/marcar', { id: b.dataset.ok, status: 'confirmado' }); await carregarResumo(); render(); }));
+  document.querySelectorAll('[data-nao]').forEach((b) => (b.onclick = async () => { await api('/api/comprovantes/marcar', { id: b.dataset.nao, status: 'descartado' }); await carregarResumo(); render(); }));
+}
+
+// ---------- Microfone: grava, transforma em texto e coloca no campo ----------
+function botaoMic(alvo) {
+  return `<button type="button" class="botao secundario pequeno" data-mic="${alvo}" title="Gravar áudio">🎤 Gravar</button>`;
+}
+function ligarMics() {
+  document.querySelectorAll('[data-mic]').forEach((b) => {
+    let gravador = null, partes = [];
+    b.onclick = async () => {
+      if (gravador) { gravador.stop(); return; }
+      if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) return alert('Este navegador não grava áudio. Use o Chrome ou o Safari atualizado.');
+      let stream;
+      try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch { return alert('Permita o uso do microfone para gravar.'); }
+      partes = [];
+      gravador = new MediaRecorder(stream);
+      gravador.ondataavailable = (e) => e.data.size && partes.push(e.data);
+      gravador.onstop = async () => {
+        stream.getTracks().forEach((t) => t.stop());
+        const tipo = gravador.mimeType || 'audio/webm';
+        gravador = null;
+        b.textContent = '⏳ Ouvindo...'; b.disabled = true;
+        try {
+          const r = await fetch('/api/voz', { method: 'POST', headers: { 'Content-Type': tipo }, body: new Blob(partes, { type: tipo }) });
+          const j = await r.json();
+          if (!r.ok) throw new Error(j.erro || 'Não consegui ouvir.');
+          const campo = document.getElementById(b.dataset.mic);
+          campo.value = (campo.value ? campo.value.trim() + ' ' : '') + j.texto;
+          campo.focus();
+        } catch (e) { alert(e.message); }
+        b.disabled = false; b.textContent = '🎤 Gravar';
+      };
+      gravador.start();
+      b.textContent = '⏹ Parar';
+    };
+  });
+}
+
+// ---------- v3: envio de arquivo (planilha ou extrato) ----------
+async function enviarArquivo(url, arquivo) {
+  const texto = await arquivo.text();
+  const r = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'text/plain; charset=utf-8' }, body: texto });
+  const j = await r.json();
+  if (!r.ok) throw new Error(j.erro || 'Erro');
+  return j;
+}
+const brl = (v) => Number(v || 0).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+const hojeISO = () => new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
+
+// ---------- CRM ----------
+async function telaCRM() {
+  const filtro = window.__filtroCRM || { busca: '', tipo: '', atraso: false };
+  const q = new URLSearchParams({ busca: filtro.busca, tipo: filtro.tipo, atraso: filtro.atraso ? '1' : '' });
+  const [C, T] = await Promise.all([api('/api/crm?' + q), api('/api/tarefas')]);
+  const k = C.contagem;
+  $('#conteudo').innerHTML = `
+    <div class="grade">
+      ${cartaoNumero('Pessoas no CRM', k.total)}${cartaoNumero('Alunos', k.aluno || 0)}${cartaoNumero('Interessados', k.interessado || 0)}${cartaoNumero('Mensalidade em aberto', k.emAtraso, k.emAtraso ? 'vermelho' : '')}
+    </div>
+    <div class="cartao" style="margin-top:16px"><h4>Tarefas abertas <span class="selo cinza">${T.length}</span></h4>
+      ${T.slice(0, 15).map((t) => `<div class="item"><div><b>${esc(t.texto)}</b><div class="sub" style="margin:0">${t.pessoa ? esc(t.pessoa) + ' · ' : ''}${t.prazo ? 'até ' + t.prazo.split('-').reverse().join('/') : 'sem prazo'}${t.prazo && t.prazo < hojeISO() ? ' <span class="selo vermelho">atrasada</span>' : ''}</div></div><button class="botao pequeno" data-feita="${t.id}">Feita</button></div>`).join('') || '<div class="vazio">Nenhuma tarefa aberta.</div>'}
+      <div class="linha" style="margin-top:10px"><input id="nova-tarefa" placeholder="Nova tarefa, ex.: ligar para o pastor João">${botaoMic('nova-tarefa')}<input id="prazo-tarefa" type="date" style="flex:0 0 160px"><button class="botao pequeno" id="btn-tarefa">Criar</button></div>
+    </div>
+    <div class="cartao"><h4>Pessoas</h4>
+      <div class="linha"><input id="busca-crm" placeholder="Buscar por nome, telefone, e-mail ou curso" value="${esc(filtro.busca)}">
+        <select id="tipo-crm" style="flex:0 0 150px"><option value="">Todos</option>${Object.entries(C.tipos).map(([id, n]) => `<option value="${id}" ${filtro.tipo === id ? 'selected' : ''}>${esc(n)}</option>`).join('')}</select>
+        <label style="flex:0 0 auto;margin:0"><input type="checkbox" id="atraso-crm" ${filtro.atraso ? 'checked' : ''} style="width:auto"> Em atraso</label></div>
+      <div class="acoes" style="margin:10px 0"><a class="botao pequeno" href="#pessoa/nova">Nova pessoa</a>
+        <label class="botao secundario pequeno" style="margin:0;cursor:pointer">Importar planilha (CSV)<input type="file" id="arq-crm" accept=".csv,.txt" hidden></label>
+        <a class="botao secundario pequeno" href="/api/crm/exportar">Baixar planilha</a></div>
+      ${C.pessoas.map((p) => `<a class="item" href="#pessoa/${p.id}" style="text-decoration:none;color:inherit"><div><b>${esc(p.nome || p.telefone || 'Sem nome')}</b> <span class="selo cinza">${esc(C.tipos[p.tipo] || p.tipo)}</span>${p.financeiro?.atrasadas ? ` <span class="selo vermelho">${p.financeiro.atrasadas} em aberto</span>` : ''}
+        <div class="sub" style="margin:0">${esc([p.curso, p.modalidade, p.telefone].filter(Boolean).join(' · '))}</div></div><span class="seta">${ico('seta')}</span></a>`).join('') || '<div class="vazio">Ninguém encontrado.</div>'}
+      <p class="sub" style="margin-top:12px">Planilha: a primeira linha deve ter os títulos. A Central entende: nome, telefone, email, tipo, curso, modalidade, situacao, valor, vencimento (dia), pago ate (mês aaaa-mm), tags, obs. Quem já existe (mesmo telefone ou e-mail) é atualizado, não duplicado.</p>
+    </div>`;
+  let t;
+  $('#busca-crm').oninput = (e) => { clearTimeout(t); t = setTimeout(() => { window.__filtroCRM = { ...filtro, busca: e.target.value }; telaCRM().then(() => { const i = $('#busca-crm'); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }); }, 400); };
+  $('#tipo-crm').onchange = (e) => { window.__filtroCRM = { ...filtro, tipo: e.target.value }; telaCRM(); };
+  $('#atraso-crm').onchange = (e) => { window.__filtroCRM = { ...filtro, atraso: e.target.checked }; telaCRM(); };
+  $('#arq-crm').onchange = async (e) => {
+    const f = e.target.files[0]; if (!f) return;
+    try { const r = await enviarArquivo('/api/crm/importar', f); alert(`Pronto: ${r.criadas} pessoas novas e ${r.atualizadas} atualizadas.`); } catch (er) { alert(er.message); }
+    telaCRM();
+  };
+  ligarMics();
+  $('#btn-tarefa').onclick = async () => { const texto = $('#nova-tarefa').value.trim(); if (!texto) return; await api('/api/tarefas', { texto, prazo: $('#prazo-tarefa').value || null }); telaCRM(); };
+  document.querySelectorAll('[data-feita]').forEach((b) => (b.onclick = async () => { await api('/api/tarefas/concluir', { id: b.dataset.feita }); telaCRM(); }));
+}
+function cartaoNumero(rotulo, n, cor = '') {
+  return `<div class="cartao" style="margin:0;text-align:center"><div style="font-size:32px;font-weight:800;color:${cor === 'vermelho' ? 'var(--perigo)' : 'var(--marinho)'}">${esc(n)}</div><div class="sub" style="margin:0">${esc(rotulo)}</div></div>`;
+}
+
+async function telaPessoa(id) {
+  const C = await api('/api/crm');
+  const p = id && id !== 'nova' ? await api('/api/crm/pessoa?id=' + encodeURIComponent(id)) : { nome: '', telefone: '', email: '', tipo: 'interessado', curso: '', modalidade: '', situacao: '', obs: '', tags: [], mensalidade: { valor: 0, dia: 10, ativo: false }, historico: [], tarefas: [] };
+  $('#titulo').textContent = p.id ? (p.nome || 'Ficha') : 'Nova pessoa';
+  const f = p.financeiro;
+  const campo = (k, rot, tipo = 'text') => `<label>${rot}</label><input data-p="${k}" type="${tipo}" value="${esc(p[k] || '')}">`;
+  $('#conteudo').innerHTML = `<a href="#crm" class="sub">← Voltar ao CRM</a>
+    <div class="grade" style="margin-top:10px">
+      <div class="cartao" style="margin:0"><h4>Dados</h4>
+        ${campo('nome', 'Nome')}${campo('telefone', 'Telefone (com DDD)')}${campo('email', 'E-mail', 'email')}
+        <label>Tipo</label><select data-p="tipo">${Object.entries(C.tipos).map(([k, n]) => `<option value="${k}" ${p.tipo === k ? 'selected' : ''}>${esc(n)}</option>`).join('')}</select>
+        ${campo('curso', 'Curso')}${campo('modalidade', 'Modalidade (presencial, EAD...)')}${campo('situacao', 'Situação (ativo, trancado...)')}
+        <label>Etiquetas (separadas por vírgula)</label><input data-p="tags" value="${esc((p.tags || []).join(', '))}">
+        <label>Observações</label><textarea data-p="obs">${esc(p.obs || '')}</textarea>
+      </div>
+      <div class="cartao" style="margin:0"><h4>Mensalidade</h4>
+        <label><input type="checkbox" id="m-ativo" ${p.mensalidade?.ativo ? 'checked' : ''} style="width:auto"> Cobrar mensalidade desta pessoa</label>
+        <label>Valor (R$)</label><input id="m-valor" value="${esc(p.mensalidade?.valor || '')}" inputmode="decimal">
+        <label>Dia do vencimento</label><input id="m-dia" type="number" min="1" max="28" value="${esc(p.mensalidade?.dia || 10)}">
+        <label>Último mês pago (aaaa-mm)</label><input id="m-pago" placeholder="2026-11" value="${esc(p.mensalidade?.ultimoMesPago || '')}">
+        ${f?.ativo ? `<p class="${f.atrasadas ? 'aviso' : 'sub'}" style="margin-top:10px">${f.atrasadas ? `${f.atrasadas} mensalidade(s) em aberto desde ${f.maisAntiga.vencimento.split('-').reverse().join('/')}.` : 'Em dia.'} Próximo vencimento: ${f.proximoVencimento.split('-').reverse().join('/')}.</p>
+          ${f.atrasadas ? `<button class="botao pequeno" id="btn-pago">Registrar mensalidade paga</button>` : ''}` : ''}
+        <p class="sub" style="margin-top:10px">A régua de cobrança usa estes dados e manda sempre o link da área do aluno (Stripe ou Asaas). Nunca InfinitePay.</p>
+      </div>
+    </div>
+    <div class="acoes" style="margin:14px 0"><button class="botao" id="btn-salvar-p">Salvar ficha</button>${p.id ? '<button class="botao secundario" id="btn-apagar-p">Apagar ficha</button>' : ''}</div>
+    ${p.id ? `<div class="cartao"><h4>Histórico</h4>
+      <div class="linha"><input id="nota" placeholder="Anotar algo nesta ficha"><button class="botao pequeno" id="btn-nota">Anotar</button></div>
+      ${(p.historico || []).slice().reverse().slice(0, 60).map((h) => `<div class="item"><div><div class="sub" style="margin:0">${quando(h.quando)}</div>${esc(h.texto)}</div></div>`).join('') || '<div class="vazio">Sem histórico ainda.</div>'}
+    </div>` : ''}`;
+  const juntar = () => {
+    const c = { id: p.id };
+    document.querySelectorAll('[data-p]').forEach((i) => (c[i.dataset.p] = i.value));
+    c.tags = c.tags.split(',').map((x) => x.trim()).filter(Boolean);
+    c.mensalidade = { ativo: $('#m-ativo').checked, valor: $('#m-valor').value || 0, dia: $('#m-dia').value, ultimoMesPago: $('#m-pago').value.trim() };
+    return c;
+  };
+  $('#btn-salvar-p').onclick = async () => { try { const r = await api('/api/crm/salvar', juntar()); location.hash = 'pessoa/' + r.id; telaPessoa(r.id); } catch (e) { alert(e.message); } };
+  if (p.id) {
+    $('#btn-apagar-p').onclick = async () => { if (!confirm('Apagar esta ficha de vez? O histórico e as tarefas dela somem.')) return; await api('/api/crm/apagar', { id: p.id }); location.hash = 'crm'; };
+    $('#btn-nota').onclick = async () => { const nota = $('#nota').value.trim(); if (!nota) return; await api('/api/crm/salvar', { id: p.id, nota }); telaPessoa(p.id); };
+    if ($('#btn-pago')) $('#btn-pago').onclick = async () => { await api('/api/crm/pagamento', { id: p.id }); telaPessoa(p.id); };
+  }
+}
+
+// ---------- Contabilidade ----------
+async function telaContabil() {
+  const mes = window.__mesContabil || hojeISO().slice(0, 7);
+  const [K, B] = await Promise.all([api('/api/contabil?mes=' + mes), api('/api/cobranca')]);
+  const r = K.resumo;
+  $('#conteudo').innerHTML = `
+    <div class="linha" style="margin-bottom:12px"><label style="margin:0">Mês</label><input type="month" id="mes" value="${mes}" style="flex:0 0 180px"></div>
+    <div class="grade">${cartaoNumero('Entradas', brl(r.entradas))}${cartaoNumero('Saídas', brl(-r.saidas), 'vermelho')}${cartaoNumero('Saldo', brl(r.saldo), r.saldo < 0 ? 'vermelho' : '')}</div>
+    <div class="grade" style="margin-top:16px">
+      <div class="cartao" style="margin:0"><h4>Por categoria</h4>
+        ${Object.entries(r.porCategoria).sort((a, b) => b[1] - a[1]).map(([c, v]) => `<div class="item"><span>${esc(c)}</span><b style="color:${v < 0 ? 'var(--perigo)' : 'var(--ok)'}">${brl(v)}</b></div>`).join('') || '<div class="vazio">Nada lançado neste mês.</div>'}</div>
+      <div class="cartao" style="margin:0"><h4>Novo lançamento</h4>
+        <label>Data</label><input type="date" id="l-data" value="${hojeISO()}">
+        <label>Descrição</label><input id="l-desc" placeholder="Ex.: aluguel da sala">
+        <label>Valor (use menos para saída: -850,00)</label><input id="l-valor" inputmode="decimal">
+        <label>Categoria</label><select id="l-cat"><option value="">Escolher sozinho</option>${K.categorias.map((c) => `<option>${esc(c)}</option>`).join('')}</select>
+        <div class="acoes" style="margin-top:10px"><button class="botao pequeno" id="btn-lancar">Lançar</button>
+          <label class="botao secundario pequeno" style="margin:0;cursor:pointer">Importar extrato (OFX ou CSV)<input type="file" id="arq-extrato" accept=".ofx,.csv,.txt" hidden></label></div>
+        <p class="sub">No app do banco, exporte o extrato em OFX (ou CSV) e envie aqui. A Central ignora o que já foi lançado. Ligação direta com o banco (Open Finance) é paga e fica para depois.</p></div>
+    </div>
+    <div class="cartao" style="margin-top:16px"><h4>Lançamentos do mês <span class="selo cinza">${K.lancamentos.length}</span></h4>
+      ${K.lancamentos.map((l) => `<div class="item"><div><b>${esc(l.descricao)}</b><div class="sub" style="margin:0">${l.data.split('-').reverse().join('/')} · ${esc(l.origem)}${l.conta ? ' · ' + esc(l.conta) : ''}</div></div>
+        <div class="linha" style="flex:0 0 auto"><select data-cat="${l.id}" style="width:auto">${K.categorias.map((c) => `<option ${c === l.categoria ? 'selected' : ''}>${esc(c)}</option>`).join('')}</select><b style="min-width:100px;text-align:right;color:${l.valor < 0 ? 'var(--perigo)' : 'var(--ok)'}">${brl(l.valor)}</b><button class="botao secundario pequeno" data-apagar="${l.id}">×</button></div></div>`).join('') || '<div class="vazio">Nenhum lançamento.</div>'}
+    </div>
+    <div class="cartao"><h4>Régua de cobrança</h4>
+      <p class="sub">Lembretes 3 dias antes, no dia, 3 e 10 dias depois do vencimento, só nos dias e horários de Ajustes. Liga e desliga em Funções › Tesouraria. Ao chegar no limite de parcelas em aberto, a Central oferece uma conversa com você e coloca o caso em Precisa do Diretor.</p>
+      <label>Limite de parcelas em aberto para oferecer conversa com o Diretor</label><input id="c-limite" type="number" min="1" max="12" value="${B.config.limiteParcelas}">
+      <label>Link de pagamento (área do aluno do sistema SEMINAD)</label><input id="c-link" value="${esc(B.config.linkPagamento)}">
+      <button class="botao pequeno" id="btn-regua" style="margin-top:10px">Salvar régua</button>
+      <h4 style="margin-top:16px">Quem recebe lembrete hoje <span class="selo cinza">${B.hoje.length}</span></h4>
+      ${B.hoje.map((x) => `<div class="item"><div><b>${esc(x.nome || x.telefone)}</b> <span class="selo amarelo">${esc(x.etapa)}</span><div class="sub" style="margin:0">${esc(x.texto)}</div></div></div>`).join('') || '<div class="vazio">Ninguém hoje.</div>'}
+    </div>`;
+  $('#mes').onchange = (e) => { window.__mesContabil = e.target.value; telaContabil(); };
+  $('#btn-lancar').onclick = async () => { try { await api('/api/contabil/lancar', { data: $('#l-data').value, descricao: $('#l-desc').value, valor: $('#l-valor').value, categoria: $('#l-cat').value }); telaContabil(); } catch (e) { alert(e.message); } };
+  $('#arq-extrato').onchange = async (e) => { const f = e.target.files[0]; if (!f) return; const conta = prompt('De qual conta é este extrato? (ex.: Sicredi, Nubank)', '') || ''; try { const r = await enviarArquivo('/api/contabil/extrato?conta=' + encodeURIComponent(conta), f); alert(`Pronto: ${r.importados} lançamentos novos${r.repetidos ? `, ${r.repetidos} já existiam` : ''}.`); } catch (er) { alert(er.message); } telaContabil(); };
+  document.querySelectorAll('[data-cat]').forEach((s) => (s.onchange = () => api('/api/contabil/editar', { id: s.dataset.cat, categoria: s.value }).then(telaContabil)));
+  document.querySelectorAll('[data-apagar]').forEach((b) => (b.onclick = async () => { if (!confirm('Apagar este lançamento?')) return; await api('/api/contabil/editar', { id: b.dataset.apagar, apagar: true }); telaContabil(); }));
+  $('#btn-regua').onclick = async () => { try { await api('/api/cobranca', { limiteParcelas: $('#c-limite').value, linkPagamento: $('#c-link').value }); telaContabil(); } catch (e) { alert(e.message); } };
+}
+
+// ---------- Loja ----------
+async function telaLoja() {
+  const L = await api('/api/loja');
+  const R0 = L.config.remetente;
+  const st = { aguardando_pagamento: ['Aguardando pagamento', 'amarelo'], pago_sem_frete: ['Pago na Loja: falta o frete', 'amarelo'], pago: ['Pago: gerar etiqueta', 'verde'], etiqueta: ['Etiqueta pronta: postar', 'verde'], enviado: ['Enviado', 'cinza'], entregue: ['Entregue', 'cinza'], cancelado: ['Cancelado', 'cinza'] };
+  const opcLivros = L.livros.filter((l) => l.ativo !== false).map((l) => `<option value="${l.id}">${esc(l.titulo)} · ${brl(l.preco)}</option>`).join('');
+  const campoR = (k, rot, ph = '') => `<div style="flex:1;min-width:140px"><label>${rot}</label><input data-rem="${k}" value="${esc(R0[k] || '')}" placeholder="${ph}"></div>`;
+  $('#conteudo').innerHTML = `<p class="sub">O link da InfinitePay serve só para livros e o frete deles. A etiqueta sai do Melhor Envio como pessoa física (CPF do remetente), paga com o saldo da sua carteira de lá, e vai pelo WhatsApp para quem cuida do envio.</p>
+    <div class="cartao"><h4>Remetente (sai na etiqueta)</h4>
+      <div class="linha" style="flex-wrap:wrap">${campoR('nome', 'Nome completo')}${campoR('cpf', 'CPF')}${campoR('telefone', 'Telefone', '17 9....')}${campoR('email', 'E-mail')}</div>
+      <div class="linha" style="flex-wrap:wrap">${campoR('cep', 'CEP')}${campoR('rua', 'Rua')}${campoR('numero', 'Número')}${campoR('complemento', 'Complemento')}</div>
+      <div class="linha" style="flex-wrap:wrap">${campoR('bairro', 'Bairro')}${campoR('cidade', 'Cidade')}${campoR('uf', 'UF', 'SP')}</div>
+      <label>Quem imprime e posta (nome, função ou assunto cadastrado em Equipe)</label><input id="eq-envio" value="${esc(L.config.equipeEnvio || '')}" placeholder="Ex.: Junior">
+      <button class="botao pequeno" id="btn-rem" style="margin-top:10px">Salvar remetente</button></div>
+    <div class="grade">
+      <div class="cartao" style="margin:0"><h4>Catálogo <span class="selo cinza">${L.livros.length}</span></h4>
+        ${L.livros.map((l) => `<div class="item"><div><b>${esc(l.titulo)}</b>${l.ativo === false ? ' <span class="selo cinza">fora de venda</span>' : ''}<div class="sub" style="margin:0">${brl(l.preco)}${l.estoque !== undefined ? ' · estoque ' + l.estoque : ''} · ${l.peso} kg</div></div><button class="botao secundario pequeno" data-editar="${l.id}">Editar</button></div>`).join('') || '<div class="vazio">Cadastre seus livros abaixo.</div>'}
+        <h4 style="margin-top:14px" id="titulo-livro">Novo livro</h4><input type="hidden" id="b-id">
+        <label>Título</label><input id="b-titulo"><label>Autor</label><input id="b-autor" value="Prof. Pr. Isaías Ferreira Th. M.">
+        <div class="linha" style="align-items:flex-end"><div style="flex:1;min-width:0"><label>Preço (R$)</label><input id="b-preco" inputmode="decimal"></div><div style="flex:1;min-width:0"><label>Estoque</label><input id="b-estoque" type="number"></div></div>
+        <div class="linha" style="align-items:flex-end"><div style="flex:1;min-width:0"><label>Peso (kg)</label><input id="b-peso" placeholder="0,6"></div><div style="flex:1;min-width:0"><label>Largura (cm)</label><input id="b-larg" placeholder="16"></div><div style="flex:1;min-width:0"><label>Altura (cm)</label><input id="b-alt" placeholder="4"></div><div style="flex:1;min-width:0"><label>Compr. (cm)</label><input id="b-comp" placeholder="23"></div></div>
+        <label>Descrição curta</label><textarea id="b-desc"></textarea>
+        <label><input type="checkbox" id="b-ativo" checked style="width:auto"> À venda</label>
+        <div class="acoes" style="margin-top:8px"><button class="botao pequeno" id="btn-livro">Salvar livro</button></div>
+      </div>
+      <div class="cartao" style="margin:0"><h4>Venda feita na Loja Online da InfinitePay</h4>
+        <p class="sub">A InfinitePay não avisa outros sistemas sobre as vendas da Loja Online. Quando chegar uma venda no app dela, registre aqui (ou me diga no Claude). A Central chama o comprador no WhatsApp, pede o endereço, calcula o frete, cobra o frete e gera a etiqueta.</p>
+        <label>Nome do comprador</label><input id="vi-nome">
+        <label>WhatsApp do comprador</label><input id="vi-tel" type="tel" placeholder="17 99999-9999">
+        <label>Livro</label><select id="vi-livro">${opcLivros}</select>
+        <div class="linha"><div style="flex:1"><label>Quantidade</label><input id="vi-qtd" type="number" min="1" value="1"></div><div style="flex:1"><label>Valor pago (R$)</label><input id="vi-valor" inputmode="decimal"></div></div>
+        <button class="botao pequeno" id="btn-vi" style="margin-top:10px">Registrar venda</button>
+      </div>
+    </div>
+    <div class="cartao" style="margin-top:16px"><h4>Pedidos</h4>
+      ${L.pedidos.map((p) => `<div class="item" style="align-items:flex-start"><div><b>${esc(p.nome || 'Sem nome')}</b> · ${brl(p.total || p.valorCobrado || p.valorLivros || 0)} <span class="selo ${(st[p.status] || ['', 'cinza'])[1]}">${(st[p.status] || [p.status])[0]}</span>
+        <div class="sub" style="margin:0">${p.itens.map((i) => `${i.quantidade}x ${esc(i.titulo)}`).join(', ')}${p.frete ? ' · ' + esc(p.frete.servico) + ' ' + brl(p.frete.preco) : ''} · ${quando(p.criado)}</div>
+        ${p.destinatario ? `<div class="sub" style="margin:0">${esc(p.destinatario.cidade)}/${esc(p.destinatario.uf)} · CEP ${esc(p.destinatario.cep)}</div>` : ''}
+        ${p.status === 'aguardando_pagamento' && p.link ? `<div class="sub" style="margin:0">Link: ${esc(p.link)}</div>` : ''}
+        ${p.etiqueta?.url ? `<div class="sub" style="margin:0"><a href="${esc(p.etiqueta.url)}" target="_blank">Abrir etiqueta</a></div>` : ''}
+        ${p.etiqueta?.erro && !p.etiqueta?.url ? `<p class="aviso" style="margin:6px 0 0">${esc(p.etiqueta.erro)}</p>` : ''}
+        ${p.rastreio ? `<div class="sub" style="margin:0">Rastreio: ${esc(p.rastreio)}</div>` : ''}</div>
+        <div class="acoes" style="flex:0 0 auto">${p.status === 'pago' && p.frete?.servicoId ? `<button class="botao pequeno" data-etq="${p.id}">Gerar etiqueta</button>` : ''}
+        <select data-pedido="${p.id}" style="width:auto">${Object.entries(st).map(([k, v]) => `<option value="${k}" ${k === p.status ? 'selected' : ''}>${v[0]}</option>`).join('')}</select></div></div>`).join('') || '<div class="vazio">Nenhum pedido ainda.</div>'}
+    </div>`;
+  $('#btn-rem').onclick = async () => { const rem = {}; document.querySelectorAll('[data-rem]').forEach((i) => (rem[i.dataset.rem] = i.value)); try { await api('/api/loja/config', { remetente: rem, equipeEnvio: $('#eq-envio').value }); alert('Remetente salvo.'); } catch (e) { alert(e.message); } };
+  document.querySelectorAll('[data-editar]').forEach((b) => (b.onclick = () => {
+    const l = L.livros.find((x) => x.id === b.dataset.editar);
+    $('#titulo-livro').textContent = 'Editar livro'; $('#b-id').value = l.id; $('#b-titulo').value = l.titulo; $('#b-autor').value = l.autor || ''; $('#b-preco').value = l.preco; $('#b-estoque').value = l.estoque ?? ''; $('#b-peso').value = l.peso; $('#b-larg').value = l.largura; $('#b-alt').value = l.altura; $('#b-comp').value = l.comprimento; $('#b-desc').value = l.descricao || ''; $('#b-ativo').checked = l.ativo !== false; $('#b-titulo').focus();
+  }));
+  $('#btn-livro').onclick = async () => { try { await api('/api/loja/livro', { id: $('#b-id').value || undefined, titulo: $('#b-titulo').value, autor: $('#b-autor').value, preco: $('#b-preco').value, estoque: $('#b-estoque').value, peso: $('#b-peso').value, largura: $('#b-larg').value, altura: $('#b-alt').value, comprimento: $('#b-comp').value, descricao: $('#b-desc').value, ativo: $('#b-ativo').checked }); telaLoja(); } catch (e) { alert(e.message); } };
+  $('#btn-vi').onclick = async () => { try { await api('/api/loja/venda-infinitepay', { nome: $('#vi-nome').value, telefone: $('#vi-tel').value, itens: [{ livroId: $('#vi-livro').value, quantidade: Number($('#vi-qtd').value) || 1 }], valorPago: $('#vi-valor').value }); alert('Venda registrada. A Central vai chamar o comprador para o frete.'); telaLoja(); } catch (e) { alert(e.message); } };
+  document.querySelectorAll('[data-etq]').forEach((b) => (b.onclick = async () => { b.disabled = true; b.textContent = 'Gerando...'; try { await api('/api/loja/etiqueta', { id: b.dataset.etq }); } catch (e) { alert(e.message); } telaLoja(); }));
+  document.querySelectorAll('[data-pedido]').forEach((s) => (s.onchange = async () => { await api('/api/loja/pedido/mudar', { id: s.dataset.pedido, status: s.value }); telaLoja(); }));
+}
+
+// ---------- Biblioteca de áudios ----------
+async function telaAudios() {
+  const A = await api('/api/audios');
+  $('#conteudo').innerHTML = `<p class="sub">Áudios prontos para responder dúvidas frequentes (por exemplo, os que a Manus gravou). O atendente envia o áudio certo quando a pergunta for sobre aquele assunto. Arquivos OGG chegam como mensagem de voz; MP3 e M4A chegam como áudio.</p>
+    <div>
+      <div class="cartao"><h4>Adicionar áudio</h4>
+        <label>Título</label><input id="au-tit" placeholder="Ex.: Como funciona o Bacharel em Teologia">
+        <label>Assuntos (quando enviar)</label><textarea id="au-ass" placeholder="Ex.: duração do curso, grade, modalidade EAD, certificado"></textarea>
+        <label class="botao pequeno" style="margin-top:10px;cursor:pointer;display:inline-block">Escolher arquivo e enviar<input type="file" id="au-arq" accept="audio/*,.ogg,.opus,.mp3,.m4a,.aac,.wav" hidden></label>
+      </div>
+      <div class="cartao"><h4>Biblioteca <span class="selo cinza">${A.length}</span></h4>
+        ${A.map((a) => `<div class="item"><div><b>${esc(a.titulo)}</b><div class="sub" style="margin:0">${esc(a.assuntos || 'sem assuntos')} · ${Math.round(a.tamanho / 1024)} KB · enviado ${a.envios || 0}x</div></div>
+          <div class="acoes" style="flex:0 0 auto"><button class="botao secundario pequeno" data-testar="${a.id}">Testar no meu WhatsApp</button><button class="botao secundario pequeno" data-apagar-au="${a.id}">×</button></div></div>`).join('') || '<div class="vazio">Nenhum áudio ainda.</div>'}
+      </div>
+    </div>`;
+  $('#au-arq').onchange = async (e) => {
+    const f = e.target.files[0]; if (!f) return;
+    const tit = $('#au-tit').value.trim(); if (!tit) { alert('Dê um título ao áudio antes.'); e.target.value = ''; return; }
+    let tipo = f.type || ({ ogg: 'audio/ogg', opus: 'audio/ogg', mp3: 'audio/mpeg', m4a: 'audio/mp4', aac: 'audio/aac', wav: 'audio/wav' })[f.name.split('.').pop().toLowerCase()] || '';
+    const r = await fetch(`/api/audios?titulo=${encodeURIComponent(tit)}&assuntos=${encodeURIComponent($('#au-ass').value)}`, { method: 'POST', headers: { 'Content-Type': tipo }, body: f });
+    const j = await r.json().catch(() => ({})); if (!r.ok) alert(j.erro || 'Não consegui salvar.'); telaAudios();
+  };
+  document.querySelectorAll('[data-testar]').forEach((b) => (b.onclick = async () => { try { await api('/api/audios/testar', { id: b.dataset.testar }); alert('Enviado para o seu WhatsApp pessoal (Ajustes).'); } catch (e) { alert(e.message); } }));
+  document.querySelectorAll('[data-apagar-au]').forEach((b) => (b.onclick = async () => { if (!confirm('Apagar este áudio?')) return; await api('/api/audios/editar', { id: b.dataset.apagarAu, apagar: true }); telaAudios(); }));
+}
+TELAS.audios = { titulo: 'Biblioteca de áudios', render: telaAudios };
+
+// ---------- Documentos (programação, escala, calendário) ----------
+async function telaDocumentos() {
+  const D = await api('/api/documentos');
+  const cat = (id) => (D.categorias.find((c) => c.id === id) || {}).nome || id;
+  $('#conteudo').innerHTML = `<p class="sub">Guarde aqui a programação e a escala de aulas (PDF ou imagem). Ao subir uma nova programação, a antiga é apagada sozinha. A Central envia o documento quando um aluno pede e usa a programação para dizer a data das disciplinas em DP.</p>
+    <div class="cartao"><h4>Adicionar documento</h4>
+      <label>Categoria</label><select id="dc-cat">${D.categorias.map((c) => `<option value="${c.id}">${esc(c.nome)}</option>`).join('')}</select>
+      <label>Título</label><input id="dc-tit" placeholder="Ex.: Programação 1º semestre 2027">
+      <label>Descrição (opcional)</label><input id="dc-desc" placeholder="Ex.: turmas de segunda, quinta e sábado">
+      <label style="display:flex;gap:8px;align-items:center;margin-top:8px"><input type="checkbox" id="dc-subst" checked style="width:auto"> Substituir o documento antigo desta categoria</label>
+      <label class="botao pequeno" style="margin-top:10px;cursor:pointer;display:inline-block">Escolher arquivo e enviar<input type="file" id="dc-arq" accept="application/pdf,image/*" hidden></label>
+    </div>
+    <div class="cartao"><h4>Biblioteca <span class="selo cinza">${D.lista.length}</span></h4>
+      ${D.lista.map((d) => `<div class="item"><div><b>${esc(d.titulo)}</b><div class="sub" style="margin:0">${esc(cat(d.categoria))} · ${Math.round(d.tamanho / 1024)} KB · enviado ${d.envios || 0}x · ${new Date(d.criado).toLocaleDateString('pt-BR')}</div></div>
+        <div class="acoes" style="flex:0 0 auto"><button class="botao secundario pequeno" data-testar-dc="${d.id}">Testar no meu WhatsApp</button><button class="botao secundario pequeno" data-apagar-dc="${d.id}">×</button></div></div>`).join('') || '<div class="vazio">Nenhum documento ainda.</div>'}
+    </div>`;
+  $('#dc-arq').onchange = async (e) => {
+    const f = e.target.files[0]; if (!f) return;
+    const tit = $('#dc-tit').value.trim(); if (!tit) { alert('Dê um título antes.'); e.target.value = ''; return; }
+    const tipo = f.type || (f.name.toLowerCase().endsWith('.pdf') ? 'application/pdf' : '');
+    const q = `titulo=${encodeURIComponent(tit)}&categoria=${$('#dc-cat').value}&descricao=${encodeURIComponent($('#dc-desc').value)}&substituir=${$('#dc-subst').checked ? 'sim' : 'nao'}`;
+    const r = await fetch(`/api/documentos?${q}`, { method: 'POST', headers: { 'Content-Type': tipo }, body: f });
+    const j = await r.json().catch(() => ({})); if (!r.ok) alert(j.erro || 'Não consegui salvar.'); telaDocumentos();
+  };
+  document.querySelectorAll('[data-testar-dc]').forEach((b) => (b.onclick = async () => { try { await api('/api/documentos/testar', { id: b.dataset.testarDc }); alert('Enviado para o seu WhatsApp pessoal.'); } catch (e) { alert(e.message); } }));
+  document.querySelectorAll('[data-apagar-dc]').forEach((b) => (b.onclick = async () => { if (!confirm('Apagar este documento?')) return; await api('/api/documentos/apagar', { id: b.dataset.apagarDc }); telaDocumentos(); }));
+}
+TELAS.documentos = { titulo: 'Documentos', render: telaDocumentos };
+
+// ---------- Programação das aulas e turmas ----------
+let progDia = 'segunda';
+async function telaProgramacao() {
+  const P = await api('/api/programacao');
+  const turmasDia = P.turmas.filter((t) => t.dia === progDia).sort((a, b) => a.aula - b.aula || a.nome.localeCompare(b.nome, 'pt-BR', { numeric: true }));
+  const linhasDe = (id) => P.linhas.filter((l) => l.turmaId === id);
+  $('#conteudo').innerHTML = `<p class="sub">Cadastre as turmas de cada dia e a programação de matérias, no mesmo modelo do calendário em PDF. O campo "Grupo do WhatsApp" liga a turma ao grupo (ex.: SEGUNDA T6): assim o lembrete de aula diz a matéria e o professor do dia, e o aviso de DP informa a data certa.</p>
+    <div class="cartao"><h4>Período</h4>
+      <label>Nome do período</label><input id="pg-per" value="${esc(P.periodo.nome)}" placeholder="2.2026 – 4º trimestre">
+      <label>Prazo final de trabalhos e provas substitutivas</label><input id="pg-prazo" value="${esc(P.periodo.prazoFinal)}" placeholder="14 DE DEZEMBRO/2026">
+      <label>Observação geral</label><input id="pg-obs" value="${esc(P.periodo.observacao)}">
+      <label>Horário da 1ª aula</label><input id="pg-a1" value="${esc(P.aulas[1])}"><label>Horário da 2ª aula</label><input id="pg-a2" value="${esc(P.aulas[2])}">
+      <div class="acoes" style="margin-top:10px"><button class="botao pequeno" id="pg-salvar-per">Salvar período</button></div></div>
+    <div class="cartao"><h4>Dia</h4><div class="acoes">${Object.entries(P.dias).map(([k, n]) => `<button class="botao ${k === progDia ? '' : 'secundario'} pequeno" data-pg-dia="${k}">${n}</button>`).join('')}</div>
+      <div class="acoes" style="margin-top:10px"><a class="botao secundario pequeno" href="/programacao/imprimir?dia=${progDia}" target="_blank">Ver para imprimir ou salvar PDF</a></div></div>
+    ${turmasDia.map((t) => `<div class="cartao"><h4>${esc(t.nome)} <span class="selo cinza">${t.aula}ª aula</span>${t.grupo ? ` <span class="selo azul">grupo: ${esc(t.grupo)}</span>` : ''}</h4>
+      ${t.curso ? `<div class="sub" style="margin:0">${esc(t.curso)}</div>` : ''}
+      <table style="width:100%;font-size:13px;border-collapse:collapse;margin-top:8px"><tr style="text-align:left"><th>Mês</th><th>Tipo</th><th>Matéria</th><th>Dias</th><th>Avaliação</th><th>Professor</th><th></th></tr>
+      ${linhasDe(t.id).map((l) => `<tr><td>${esc(l.mes)}/${l.ano}</td><td>${esc(l.tipo)}</td><td><b>${esc(l.materia)}</b></td><td>${esc(l.dias)}</td><td>${esc(l.avaliacao)}</td><td>${esc(l.professor)}</td><td><button class="botao secundario pequeno" data-pg-apagar-linha="${l.id}">×</button></td></tr>`).join('') || '<tr><td colspan="7" class="sub">Nenhuma matéria ainda.</td></tr>'}</table>
+      <details style="margin-top:8px"><summary>Adicionar matéria</summary>
+        <label>Mês</label><select data-pg-mes="${t.id}">${P.meses.map((m) => `<option>${m}</option>`).join('')}</select>
+        <label>Ano</label><input data-pg-ano="${t.id}" type="number" value="${new Date().getFullYear()}">
+        <label>Tipo</label><select data-pg-tipo="${t.id}"><option>MATÉRIA</option><option>MATÉRIA BÔNUS</option><option>AULA BÔNUS</option><option>TCC</option><option>SABATINA</option></select>
+        <label>Matéria</label><input data-pg-materia="${t.id}" placeholder="T.S. SOTERIOLOGIA">
+        <label>Dias</label><input data-pg-dias="${t.id}" placeholder="9, 16, 23 (Pesq. Campo)">
+        <label>Avaliação</label><input data-pg-aval="${t.id}" placeholder="30">
+        <label>Professor(a)</label><input data-pg-prof="${t.id}" placeholder="ISAIAS FERREIRA">
+        <div class="acoes" style="margin-top:8px"><button class="botao pequeno" data-pg-add="${t.id}">Adicionar</button></div></details>
+      <div class="acoes" style="margin-top:8px"><button class="botao secundario pequeno" data-pg-editar="${t.id}">Editar turma</button><button class="botao secundario pequeno" data-pg-apagar="${t.id}">Apagar turma</button></div></div>`).join('') || '<div class="cartao"><div class="vazio">Nenhuma turma neste dia.</div></div>'}
+    <div class="cartao"><h4 id="pg-tit-turma">Nova turma (${esc(P.dias[progDia])})</h4><input type="hidden" id="pg-id">
+      <label>Nome da turma</label><input id="pg-nome" placeholder="TURMA 6 – CICLO 1">
+      <label>Aula</label><select id="pg-aula"><option value="1">1ª aula</option><option value="2">2ª aula</option></select>
+      <label>Curso / ciclo</label><input id="pg-curso" placeholder="Ciclo 1, Bacharel, Sala inicial...">
+      <label>Grupo do WhatsApp (texto que aparece no nome do grupo)</label><input id="pg-grupo" placeholder="SEGUNDA T6">
+      <label>Observação</label><input id="pg-tobs">
+      <div class="acoes" style="margin-top:10px"><button class="botao pequeno" id="pg-salvar-turma">Salvar turma</button></div></div>`;
+  document.querySelectorAll('[data-pg-dia]').forEach((b) => (b.onclick = () => { progDia = b.dataset.pgDia; telaProgramacao(); }));
+  $('#pg-salvar-per').onclick = async () => { await api('/api/programacao/periodo', { nome: $('#pg-per').value, prazoFinal: $('#pg-prazo').value, observacao: $('#pg-obs').value, aula1: $('#pg-a1').value, aula2: $('#pg-a2').value }); alert('Período salvo.'); };
+  $('#pg-salvar-turma').onclick = async () => {
+    try { await api('/api/programacao/turma', { id: $('#pg-id').value || undefined, nome: $('#pg-nome').value, dia: progDia, aula: $('#pg-aula').value, curso: $('#pg-curso').value, grupo: $('#pg-grupo').value, observacao: $('#pg-tobs').value }); telaProgramacao(); } catch (e) { alert(e.message); }
+  };
+  document.querySelectorAll('[data-pg-editar]').forEach((b) => (b.onclick = () => {
+    const t = P.turmas.find((x) => x.id === b.dataset.pgEditar);
+    $('#pg-id').value = t.id; $('#pg-nome').value = t.nome; $('#pg-aula').value = t.aula; $('#pg-curso').value = t.curso || ''; $('#pg-grupo').value = t.grupo || ''; $('#pg-tobs').value = t.observacao || '';
+    $('#pg-tit-turma').textContent = 'Editar ' + t.nome; $('#pg-nome').scrollIntoView({ behavior: 'smooth' });
+  }));
+  document.querySelectorAll('[data-pg-apagar]').forEach((b) => (b.onclick = async () => { if (!confirm('Apagar esta turma e toda a programação dela?')) return; await api('/api/programacao/turma/apagar', { id: b.dataset.pgApagar }); telaProgramacao(); }));
+  document.querySelectorAll('[data-pg-apagar-linha]').forEach((b) => (b.onclick = async () => { await api('/api/programacao/linha/apagar', { id: b.dataset.pgApagarLinha }); telaProgramacao(); }));
+  document.querySelectorAll('[data-pg-add]').forEach((b) => (b.onclick = async () => {
+    const id = b.dataset.pgAdd; const v = (k) => document.querySelector(`[data-pg-${k}="${id}"]`).value;
+    try { await api('/api/programacao/linha', { turmaId: id, mes: v('mes'), ano: v('ano'), tipo: v('tipo'), materia: v('materia'), dias: v('dias'), avaliacao: v('aval'), professor: v('prof') }); telaProgramacao(); } catch (e) { alert(e.message); }
+  }));
+}
+TELAS.programacao = { titulo: 'Programação de aulas', render: telaProgramacao };
+
+// ---------- Comunicados em massa ----------
+async function telaComunicados() {
+  const C = await api('/api/comunicados');
+  const D = await api('/api/documentos');
+  const st = { aguardando: ['Aguardando seu OK', 'amarelo'], enviando: ['Enviando', 'azul'], cancelado: ['Cancelado', 'cinza'] };
+  $('#conteudo').innerHTML = `<p class="sub">Escreva o aviso, escolha para quem vai e veja a prévia. Nada sai antes do seu clique em Enviar. As mensagens saem devagar (uma a cada 10 segundos) e só no horário de envio, para proteger o número da Secretaria. Use {nome} para o primeiro nome do aluno.</p>
+    <div class="cartao"><h4>Novo comunicado</h4>
+      <label>Texto</label><textarea id="cm-txt" rows="6" placeholder="Olá, {nome}! No dia 7 de dezembro teremos aula especial de Tipologia do Tabernáculo..."></textarea>
+      <label>Para quem</label><select id="cm-pub">${Object.entries(C.publicos).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join('')}</select>
+      <label>Filtro do nome do grupo (para grupos e participantes; separe por vírgula)</label><input id="cm-fil" placeholder="Ex.: SEGUNDA, QUINTA">
+      <label>Números (só para "Lista de números")</label><textarea id="cm-num" rows="2" placeholder="17999999999, 17988888888"></textarea>
+      <label>Anexar documento ou imagem (opcional)</label><select id="cm-doc"><option value="">Nenhum</option>${D.lista.map((d) => `<option value="${d.id}">${esc(d.titulo)}</option>`).join('')}</select>
+      <div class="acoes" style="margin-top:10px"><button class="botao pequeno" id="cm-prev">Ver prévia</button><button class="botao secundario pequeno" id="cm-grupos">Ver meus grupos</button></div>
+      <div id="cm-res" class="sub" style="margin-top:10px"></div>
+    </div>
+    <div class="cartao"><h4>Fila de envio</h4><div class="sub" style="margin:0">${C.fila.naFila} mensagem(ns) na fila · ${C.fila.enviadosHoje.total || 0} enviada(s) hoje</div></div>
+    <div class="cartao"><h4>Comunicados</h4>
+      ${C.lista.map((c) => `<div class="item" style="align-items:flex-start"><div><b>${esc(c.titulo)}</b> <span class="selo ${(st[c.status] || ['', 'cinza'])[1]}">${(st[c.status] || [c.status])[0]}</span><div class="sub" style="margin:0">${esc(C.publicos[c.publico] || c.publico)}${c.filtro ? ' · ' + esc(c.filtro) : ''} · ${c.total} destino(s) · ex.: ${esc((c.amostra || []).slice(0, 3).join(', '))}</div></div>
+        <div class="acoes" style="flex:0 0 auto">${c.status === 'aguardando' ? `<button class="botao pequeno" data-enviar-cm="${c.id}">Enviar</button>` : ''}${c.status !== 'cancelado' ? `<button class="botao secundario pequeno" data-cancelar-cm="${c.id}">Cancelar</button>` : ''}</div></div>`).join('') || '<div class="vazio">Nenhum comunicado ainda.</div>'}
+    </div>`;
+  $('#cm-prev').onclick = async () => {
+    try {
+      const r = await api('/api/comunicados/criar', { texto: $('#cm-txt').value, publico: $('#cm-pub').value, filtro: $('#cm-fil').value, numeros: $('#cm-num').value, documento: $('#cm-doc').value });
+      alert(`Prévia pronta: ${r.total} destino(s). Exemplos: ${r.exemplos.join(', ')}. Confira na lista e clique em Enviar.`); telaComunicados();
+    } catch (e) { $('#cm-res').textContent = e.message; }
+  };
+  $('#cm-grupos').onclick = async () => { $('#cm-res').textContent = 'Carregando...'; try { const g = await api('/api/comunicados/grupos'); $('#cm-res').innerHTML = g.map((x) => `${esc(x.nome)} (${x.participantes})`).join('<br>') || 'Nenhum grupo.'; } catch (e) { $('#cm-res').textContent = e.message; } };
+  document.querySelectorAll('[data-enviar-cm]').forEach((b) => (b.onclick = async () => { if (!confirm('Enviar este comunicado agora? Ele sai aos poucos, no horário de envio.')) return; try { const r = await api('/api/comunicados/confirmar', { id: b.dataset.enviarCm }); alert(`${r.naFila} mensagem(ns) na fila.`); } catch (e) { alert(e.message); } telaComunicados(); }));
+  document.querySelectorAll('[data-cancelar-cm]').forEach((b) => (b.onclick = async () => { if (!confirm('Cancelar? O que ainda não saiu não será enviado.')) return; await api('/api/comunicados/cancelar', { id: b.dataset.cancelarCm }); telaComunicados(); }));
+}
+TELAS.comunicados = { titulo: 'Comunicados', render: telaComunicados };
+
+// ---------- Rotinas acadêmicas ----------
+async function telaAcademico() {
+  const A = await api('/api/academico');
+  const dias = { 1: 'Segunda', 2: 'Terça', 3: 'Quarta', 4: 'Quinta', 5: 'Sexta', 6: 'Sábado' };
+  $('#conteudo').innerHTML = `<p class="sub">Liga e desliga cada rotina em Funções (Acadêmico). Aqui você ajusta os horários e as palavras que identificam os grupos de cada dia de aula, e vê a prévia sem enviar nada.</p>
+    <div class="cartao"><h4>Grupos de aula presencial</h4><p class="sub">Palavra que aparece no nome do grupo de cada dia (ex.: SEGUNDA para "SEGUNDA T1 1ª AULA"). Deixe vazio o dia sem aula.</p>
+      ${Object.entries(dias).map(([d, n]) => `<label>${n}</label><input data-dia="${d}" value="${esc((A.diasAula[d] || []).join(', '))}">`).join('')}
+      <label>Hora do lembrete de aula</label><input id="ac-hl" type="number" min="7" max="19" value="${A.horaLembrete}">
+      <label>Hora das rotinas de segunda (EAD ausente e DP)</label><input id="ac-hr" type="number" min="7" max="19" value="${A.horaRotinas}">
+      <label>Dias sem acesso para chamar o aluno EAD</label><input id="ac-da" type="number" min="3" max="60" value="${A.diasAusencia}">
+      <div class="acoes" style="margin-top:10px"><button class="botao pequeno" id="ac-salvar">Salvar</button></div>
+    </div>
+    <div class="cartao"><h4>Prévia (não envia nada)</h4>
+      <div class="acoes"><button class="botao secundario pequeno" data-prev="presencial">Lembrete de aula de hoje</button><button class="botao secundario pequeno" data-prev="ausentes">EAD ausentes</button><button class="botao secundario pequeno" data-prev="dp">Avisos de DP</button></div>
+      <div id="ac-res" class="sub" style="margin-top:10px"></div>
+    </div>`;
+  $('#ac-salvar').onclick = async () => {
+    const diasAula = {}; document.querySelectorAll('[data-dia]').forEach((i) => { if (i.value.trim()) diasAula[i.dataset.dia] = i.value; });
+    try { await api('/api/academico', { diasAula, horaLembrete: $('#ac-hl').value, horaRotinas: $('#ac-hr').value, diasAusencia: $('#ac-da').value }); alert('Salvo.'); } catch (e) { alert(e.message); }
+  };
+  document.querySelectorAll('[data-prev]').forEach((b) => (b.onclick = async () => {
+    $('#ac-res').textContent = 'Consultando (pode levar um minuto)...';
+    try { const p = await api('/api/academico/previa', { rotina: b.dataset.prev }); $('#ac-res').innerHTML = `<b>${p.total} pessoa(s)</b>${p.grupos ? ' · grupos: ' + esc(p.grupos.join(', ') || 'nenhum') : ''}<br>` + p.itens.slice(0, 30).map((i) => `<div class="item"><div><b>${esc(i.nome || '')}</b><div class="sub" style="margin:0">${esc(i.texto)}</div></div></div>`).join(''); } catch (e) { $('#ac-res').textContent = e.message; }
+  }));
+}
+TELAS.academico = { titulo: 'Rotinas acadêmicas', render: telaAcademico };
+
+TELAS.crm = { titulo: 'CRM · Secretário geral', render: telaCRM };
+TELAS.pessoa = { titulo: 'Ficha', render: telaPessoa };
+TELAS.contabil = { titulo: 'Tesouraria e contabilidade', render: telaContabil };
+TELAS.loja = { titulo: 'Loja de livros', render: telaLoja };
+
+// ---------- Equipe ----------
+async function telaEquipe() {
+  const E = await api('/api/equipe');
+  const stCor = { 'aguardando aprovação': 'amarelo', agendado: 'amarelo', enviado: 'amarelo', confirmado: 'verde', 'concluído': 'cinza', cancelado: 'cinza' };
+  $('#conteudo').innerHTML = `<p class="sub">Cadastre quem trabalha com o senhor. O Claude chama essas pessoas pelo WhatsApp quando precisar pedir um serviço, e a Central não trata essas conversas como atendimento de aluno. Ligue a função em Funções › Direção › Acionar a equipe.</p>
+    <div class="grade">
+      <div class="cartao" style="margin:0"><h4>Equipe <span class="selo cinza">${E.membros.length}</span></h4>
+        ${E.membros.map((m) => `<div class="item"><div><b>${esc(m.nome)}</b>${m.ativo === false ? ' <span class="selo cinza">inativo</span>' : ''}<div class="sub" style="margin:0">${esc([m.funcao, m.whatsapp].filter(Boolean).join(' · '))}</div>${m.assuntos ? `<div class="sub" style="margin:0">Cuida de: ${esc(m.assuntos)}</div>` : ''}</div><button class="botao secundario pequeno" data-ed="${m.id}">Editar</button></div>`).join('') || '<div class="vazio">Ninguém cadastrado ainda.</div>'}
+        <h4 style="margin-top:14px" id="tit-m">Nova pessoa</h4><input type="hidden" id="m-id">
+        <label>Nome</label><input id="m-nome" placeholder="Ex.: João Silva">
+        <label>Função</label><input id="m-funcao" placeholder="Ex.: secretária, professor, designer, motorista">
+        <label>WhatsApp com DDD</label><input id="m-tel" type="tel" placeholder="17 99999-9999">
+        <label>Assuntos que essa pessoa resolve</label><textarea id="m-ass" placeholder="Ex.: matrículas, emissão de certificados, envio de livros"></textarea>
+        <label><input type="checkbox" id="m-ativo" checked style="width:auto"> Ativo</label>
+        <div class="acoes" style="margin-top:8px"><button class="botao pequeno" id="btn-m">Salvar</button><button class="botao secundario pequeno" id="btn-m-apagar" style="display:none">Remover</button></div>
+      </div>
+      <div class="cartao" style="margin:0"><h4>Pedir um serviço agora</h4>
+        <label>Para quem</label><select id="p-quem">${E.membros.filter((m) => m.ativo !== false).map((m) => `<option value="${m.id}">${esc(m.nome)}${m.funcao ? ' · ' + esc(m.funcao) : ''}</option>`).join('')}</select>
+        <label>O que precisa ser feito ${botaoMic('p-pedido')}</label><textarea id="p-pedido" placeholder="Ex.: preparar 5 certificados da turma de Bacharel e deixar na secretaria"></textarea>
+        <label>Prazo (opcional)</label><input id="p-prazo" placeholder="Ex.: até sexta, 17h">
+        <button class="botao pequeno" id="btn-p" style="margin-top:10px">Enviar pelo WhatsApp</button>
+        <p class="sub">Também pode pedir direto ao Claude: "peça ao João para preparar os certificados até sexta".</p>
+      </div>
+    </div>
+    <div class="cartao" style="margin-top:16px"><h4>Pedidos feitos</h4>
+      ${E.pedidos.map((p) => `<div class="item"><div><b>${esc(p.nome)}</b> <span class="selo ${stCor[p.status] || 'cinza'}">${esc(p.status)}</span><div class="sub" style="margin:0">${esc(p.pedido)}${p.prazo ? ' · prazo: ' + esc(p.prazo) : ''} · ${quando(p.criado)} · por ${esc(p.pedidoPor)}</div></div>
+        <select data-ped="${p.id}" style="width:auto">${['aguardando aprovação', 'agendado', 'enviado', 'confirmado', 'concluído', 'cancelado'].map((s) => `<option ${s === p.status ? 'selected' : ''}>${s}</option>`).join('')}</select></div>`).join('') || '<div class="vazio">Nenhum pedido ainda.</div>'}
+    </div>`;
+  ligarMics();
+  document.querySelectorAll('[data-ed]').forEach((b) => (b.onclick = () => {
+    const m = E.membros.find((x) => x.id === b.dataset.ed);
+    $('#tit-m').textContent = 'Editar pessoa'; $('#m-id').value = m.id; $('#m-nome').value = m.nome; $('#m-funcao').value = m.funcao || ''; $('#m-tel').value = m.whatsapp; $('#m-ass').value = m.assuntos || ''; $('#m-ativo').checked = m.ativo !== false; $('#btn-m-apagar').style.display = ''; $('#m-nome').focus();
+  }));
+  $('#btn-m').onclick = async () => { try { await api('/api/equipe/membro', { id: $('#m-id').value || undefined, nome: $('#m-nome').value, funcao: $('#m-funcao').value, whatsapp: $('#m-tel').value, assuntos: $('#m-ass').value, ativo: $('#m-ativo').checked }); telaEquipe(); } catch (e) { alert(e.message); } };
+  $('#btn-m-apagar').onclick = async () => { if (!confirm('Remover esta pessoa da equipe?')) return; await api('/api/equipe/membro', { id: $('#m-id').value, apagar: true }); telaEquipe(); };
+  $('#btn-p').onclick = async () => { try { const r = await api('/api/equipe/acionar', { quem: $('#p-quem').value, pedido: $('#p-pedido').value, prazo: $('#p-prazo').value }); alert(r.status === 'enviado' ? `Enviado para ${r.para}.` : r.status === 'agendado' ? `Fora do expediente: o pedido para ${r.para} sai sozinho no começo do próximo expediente.` : `O pedido para ${r.para} foi para Aprovações.`); telaEquipe(); } catch (e) { alert(e.message); } };
+  document.querySelectorAll('[data-ped]').forEach((s) => (s.onchange = () => api('/api/equipe/pedido', { id: s.dataset.ped, status: s.value }).then(telaEquipe)));
+}
+TELAS.equipe = { titulo: 'Equipe do Diretor', render: telaEquipe };
+
+// ---------- v4.9: Agentes ----------
+let FILA_EDIT = null;
+async function telaAgentes() {
+  const A = await api('/api/agentes');
+  if (!FILA_EDIT) FILA_EDIT = A.fila.map((a) => ({ ...a }));
+  const ligada = R.funcoes.ajustes.cerebro === 'agentes';
+  const opc = (lista, atual) => Object.entries(lista).map(([v, o]) => `<option value="${v}" ${v === atual ? 'selected' : ''}>${esc(o.nome || o)}</option>`).join('');
+  const salvo = (id) => A.fila.find((x) => x.id === id) || {};
+  const campos = (a, i) => {
+    const sv = salvo(a.id);
+    const chave = `<label>Chave da API ${sv.chaveSalva ? `<span class="sub">(salva ${esc(sv.chaveSalva)})</span>` : sv.usaChaveDeConexoes ? '<span class="sub">(usando a chave de Conexões)</span>' : ''}</label>
+      <input data-i="${i}" data-c="chave" type="password" autocomplete="off" placeholder="${a.tipo.startsWith('claude') || ['openai', 'gemini', 'groq'].includes(a.provedor) ? 'Deixe vazio para usar a chave de Conexões' : 'Cole a chave da API'}">`;
+    if (a.tipo === 'claude_api') return `<label>Modelo</label><select data-i="${i}" data-c="modelo">${opc({ '': 'O mesmo de Ajustes', 'claude-haiku-5-5': 'Haiku (mais barato e rápido)', 'claude-sonnet-5-5': 'Sonnet (recomendado)', 'claude-opus-5-5': 'Opus (mais caprichado)' }, a.modelo || '')}</select>${chave}`;
+    if (a.tipo === 'claude_agente') return `<label>ID da implantação (Claude Console › Implantações)</label><input data-i="${i}" data-c="deploymentId" value="${esc(a.deploymentId)}" placeholder="depl_...">
+      <p class="sub" style="margin-top:6px">Use a implantação com gatilho Manual. A Central dispara na hora em que chega a mensagem; se a sessão anterior ainda estiver rodando (modo plantão), não dispara de novo.</p>${chave}`;
+    if (a.tipo === 'openai_compat') return `<label>Qual IA</label><select data-i="${i}" data-c="provedor">${opc(A.provedores, a.provedor || 'openai')}</select>
+      <label>Endereço da API ${a.provedor === 'outro' ? '' : '<span class="sub">(opcional, já vem preenchido)</span>'}</label><input data-i="${i}" data-c="url" value="${esc(a.url)}" placeholder="${esc(A.provedores[a.provedor || 'openai']?.url || 'https://...')}">
+      <label>Modelo</label><input data-i="${i}" data-c="modelo" value="${esc(a.modelo)}" placeholder="${esc(A.provedores[a.provedor || 'openai']?.modelo || '')}">${chave}`;
+    return `<label>Endereço do webhook</label><input data-i="${i}" data-c="url" value="${esc(a.url)}" placeholder="https://...">
+      <label>Segredo enviado no cabeçalho X-Central-Segredo ${sv.segredoSalvo ? `<span class="sub">(salvo ${esc(sv.segredoSalvo)})</span>` : ''}</label><input data-i="${i}" data-c="segredo" type="password" autocomplete="off">
+      <p class="sub" style="margin-top:6px">A Central envia { contato, nome, mensagens, notasDosAgentes, instrucoes } e espera { "texto": "...", "encaminhar_ao_diretor": "", "nao_sei": false, "nota": "" }.</p>`;
+  };
+  const cartaoAgente = (a, i) => {
+    const sv = salvo(a.id);
+    return `<div class="cartao" style="margin:0 0 12px">
+      <div style="display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap"><h4 style="margin:0">${i + 1}º agente</h4>
+        <span>${sv.id ? (sv.ultimoErro ? `<span class="selo vermelho" title="${esc(sv.ultimoErro.mensagem)}">Último erro: ${quando(sv.ultimoErro.quando)}</span>` : '<span class="selo verde">Sem erros</span>') : '<span class="selo cinza">Novo</span>'}
+        ${sv.hoje ? `<span class="sub" style="margin:0 0 0 8px">hoje: ${sv.hoje.respostas} respostas · ${sv.hoje.repasses} repasses · ${sv.hoje.falhas} falhas</span>` : ''}</span></div>
+      ${sv.ultimoErro ? `<p class="aviso" style="margin-top:8px">${esc(sv.ultimoErro.mensagem)}</p>` : ''}
+      <label>Nome do agente</label><input data-i="${i}" data-c="nome" value="${esc(a.nome)}">
+      <label>Tipo</label><select data-i="${i}" data-c="tipo" data-recarrega="1">${opc(A.tipos, a.tipo)}</select>
+      <p class="sub" style="margin-top:6px">${esc(A.tipos[a.tipo]?.descricao || '')}</p>
+      ${campos(a, i)}
+      <div class="linha" style="flex-wrap:wrap;gap:16px;margin-top:10px">
+        <label style="margin:0;display:flex;gap:6px;align-items:center;color:var(--texto)"><input type="checkbox" data-i="${i}" data-c="ativo" style="width:auto" ${a.ativo !== false ? 'checked' : ''}>Ligado</label>
+        <label style="margin:0;display:flex;gap:6px;align-items:center;color:var(--texto)"><input type="checkbox" data-i="${i}" data-c="aprende" style="width:auto" ${a.aprende ? 'checked' : ''}>Apto a aprender (usa e propõe aprendizados)</label></div>
+      <div class="acoes" style="margin-top:10px">
+        ${i > 0 ? `<button class="botao secundario pequeno" data-subir="${i}">Subir</button>` : ''}
+        ${i < FILA_EDIT.length - 1 ? `<button class="botao secundario pequeno" data-descer="${i}">Descer</button>` : ''}
+        <button class="botao secundario pequeno" data-tirar="${i}">Remover</button>
+        ${sv.id ? `<button class="botao secundario pequeno" data-testar="${sv.id}">Testar</button>` : ''}<span class="sub" id="teste-${sv.id || i}"></span></div></div>`;
+  };
+  const pend = A.aprendizados.filter((x) => x.status === 'pendente');
+  const aprov = A.aprendizados.filter((x) => x.status === 'aprovado');
+  $('#conteudo').innerHTML = `
+    <div class="cartao"><h4>Fila de agentes</h4>
+      <p class="sub">Quando chega uma mensagem, a Central chama o 1º agente. Se ele falhar (sem créditos, erro, demora) ou disser que não sabe, a Central chama o 2º, e depois o 3º. Quem começou a conversa continua com ela até a pessoa ficar ${A.minutosEncerrar} minutos sem responder. Os agentes se conhecem pela Central e deixam notas uns para os outros em cada conversa.</p>
+      ${ligada ? '<span class="selo verde">Fila ligada: é ela que responde o WhatsApp</span>' : `<p class="aviso">Hoje quem responde é o cérebro ${R.funcoes.ajustes.cerebro === 'api' ? 'API' : 'pelo Plano Pro'}. Monte a fila abaixo, salve e depois ligue.</p><button class="botao pequeno" id="btn-ligar" style="margin-top:8px">Ligar a fila de agentes</button>`}
+      ${ligada ? '<button class="botao secundario pequeno" id="btn-desligar" style="margin-left:8px">Voltar para o cérebro API</button>' : ''}
+    </div>
+    ${FILA_EDIT.map(cartaoAgente).join('') || '<div class="cartao"><div class="vazio">Nenhum agente na fila ainda.</div></div>'}
+    <div class="cartao">
+      ${FILA_EDIT.length < A.max ? '<button class="botao secundario pequeno" id="btn-add">+ Adicionar agente</button>' : `<p class="sub">A fila tem no máximo ${A.max} agentes.</p>`}
+      <div class="linha" style="flex-wrap:wrap;margin-top:12px"><label style="margin:0">Encerrar a conversa depois de</label><input id="min-enc" type="number" min="1" max="240" value="${A.minutosEncerrar}" style="width:90px;flex:none"><span>minutos sem a pessoa responder</span></div>
+      <div class="linha" style="flex-wrap:wrap;margin-top:8px"><label style="margin:0">Esperar o agente do Claude Console por</label><input id="espera" type="number" min="30" max="900" value="${A.esperaAgenteSegundos}" style="width:90px;flex:none"><span>segundos antes de chamar o próximo</span></div>
+      <div class="acoes" style="margin-top:12px"><button class="botao" id="btn-salvar-fila">Salvar a fila</button><span class="sub" id="ok-fila"></span></div>
+    </div>
+    <div class="cartao"><h4>Aprendizados</h4>
+      <p class="sub">O que os agentes aptos a aprender usam além da base de conhecimento. Os agentes propõem; o senhor aprova. Também pode escrever um aqui.</p>
+      <label style="display:flex;gap:6px;align-items:center;color:var(--texto)"><input type="checkbox" id="auto-apr" style="width:auto" ${A.autoAprovar ? 'checked' : ''}>Aprovar sozinho o que os agentes propuserem (não recomendado)</label>
+      <div class="linha" style="margin-top:8px"><input id="novo-apr" placeholder="Ex.: A aula inaugural da turma de 2027 é presencial, na sede."><button class="botao pequeno" id="btn-apr">Adicionar</button></div>
+      <h4 style="margin-top:16px">Para aprovar (${pend.length})</h4>
+      ${pend.map((x) => `<div class="item"><div><b>${esc(x.texto)}</b><div class="sub" style="margin:0">${esc(x.autor)} · ${quando(x.criado)}</div></div>
+        <div class="acoes"><button class="botao pequeno" data-apr="${x.id}" data-st="aprovado">Aprovar</button><button class="botao secundario pequeno" data-apr="${x.id}" data-st="recusado">Recusar</button></div></div>`).join('') || '<div class="vazio">Nada para aprovar.</div>'}
+      <h4 style="margin-top:16px">Valendo (${aprov.length})</h4>
+      ${aprov.map((x) => `<div class="item"><div>${esc(x.texto)}<div class="sub" style="margin:0">${esc(x.autor)} · ${quando(x.criado)}</div></div>
+        <div class="acoes"><button class="botao secundario pequeno" data-apr="${x.id}" data-st="apagar">Apagar</button></div></div>`).join('') || '<div class="vazio">Nenhum aprendizado ainda.</div>'}
+    </div>`;
+  const ler = () => document.querySelectorAll('[data-i][data-c]').forEach((el) => {
+    const a = FILA_EDIT[Number(el.dataset.i)];
+    a[el.dataset.c] = el.type === 'checkbox' ? el.checked : el.value;
+  });
+  document.querySelectorAll('[data-recarrega], [data-c="provedor"]').forEach((el) => (el.onchange = () => { ler(); render(); }));
+  const mover = (i, d) => { ler(); const [x] = FILA_EDIT.splice(i, 1); FILA_EDIT.splice(i + d, 0, x); render(); };
+  document.querySelectorAll('[data-subir]').forEach((b) => (b.onclick = () => mover(Number(b.dataset.subir), -1)));
+  document.querySelectorAll('[data-descer]').forEach((b) => (b.onclick = () => mover(Number(b.dataset.descer), 1)));
+  document.querySelectorAll('[data-tirar]').forEach((b) => (b.onclick = () => { if (!confirm('Tirar este agente da fila? (só vale depois de Salvar)')) return; ler(); FILA_EDIT.splice(Number(b.dataset.tirar), 1); render(); }));
+  if ($('#btn-add')) $('#btn-add').onclick = () => { ler(); FILA_EDIT.push({ tipo: FILA_EDIT.length ? 'openai_compat' : 'claude_agente', nome: '', ativo: true, aprende: true, provedor: 'gemini' }); render(); };
+  $('#btn-salvar-fila').onclick = async () => {
+    ler();
+    try {
+      const r = await api('/api/agentes/salvar', { fila: FILA_EDIT, minutosEncerrar: Number($('#min-enc').value), esperaAgenteSegundos: Number($('#espera').value) });
+      FILA_EDIT = r.fila.map((a) => ({ ...a }));
+      render(); setTimeout(() => { if ($('#ok-fila')) $('#ok-fila').textContent = 'Salvo!'; }, 50);
+    } catch (e) { alert(e.message); }
+  };
+  document.querySelectorAll('[data-testar]').forEach((b) => (b.onclick = async () => {
+    const out = $('#teste-' + b.dataset.testar); out.textContent = 'Testando...';
+    try { const r = await api('/api/agentes/testar', { id: b.dataset.testar }); out.textContent = r.ok ? `OK em ${r.segundos}s: ${r.texto}` : `Falhou: ${r.erro}`; } catch (e) { out.textContent = 'Falhou: ' + e.message; }
+  }));
+  if ($('#btn-ligar')) $('#btn-ligar').onclick = async () => {
+    if (!A.fila.some((a) => a.ativo)) return alert('Salve pelo menos um agente ligado antes de ligar a fila.');
+    await api('/api/ajustes', { cerebro: 'agentes' }); await carregarResumo(); render();
+  };
+  if ($('#btn-desligar')) $('#btn-desligar').onclick = async () => { await api('/api/ajustes', { cerebro: 'api' }); await carregarResumo(); render(); };
+  $('#auto-apr').onchange = async (e) => { await api('/api/agentes/salvar', { autoAprovar: e.target.checked }); };
+  $('#btn-apr').onclick = async () => { try { await api('/api/agentes/aprendizado/novo', { texto: $('#novo-apr').value }); render(); } catch (e) { alert(e.message); } };
+  document.querySelectorAll('[data-apr]').forEach((b) => (b.onclick = async () => {
+    if (b.dataset.st === 'apagar' && !confirm('Apagar este aprendizado?')) return;
+    await api('/api/agentes/aprendizado', { id: b.dataset.apr, status: b.dataset.st }); render();
+  }));
+}
+TELAS.agentes = { titulo: 'Agentes', render: telaAgentes };
+// ---------- v5.0: Ramais (a Central como PABX) ----------
+let RAMAIS_EDIT = null;
+async function telaRamais() {
+  const D = await api('/api/ramais');
+  if (!RAMAIS_EDIT) RAMAIS_EDIT = D.ramais.map((r) => ({ ...r }));
+  const nomeRamal = (id) => (D.ramais.find((r) => r.id === id) || {}).nome || id;
+  const h = D.hoje || {};
+  const w = D.whatsapp || { hoje: {} };
+  const cartao = (r, i) => {
+    const st = h[r.id] || {};
+    return `<div class="cartao" style="margin:0 0 12px">
+      <div style="display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap">
+        <h4 style="margin:0">${i}. ${esc(r.nome)}</h4>
+        <span>${r.ativo ? `<span class="selo ${r.modo === 'automatico' ? 'verde' : 'amarelo'}">${r.modo === 'automatico' ? 'Automático' : 'Rascunho (o senhor aprova)'}</span>` : '<span class="selo cinza">Desligado</span>'}
+        <span class="sub" style="margin:0 0 0 8px">hoje: ${st.atendimentos || 0} atendimentos · ${st.transferencias || 0} transferências · ${st.encaminhados || 0} ao senhor · ${st.barrados || 0} barradas pelo fiscal</span></span></div>
+      <p class="sub" style="margin-top:6px">${esc(r.descricao)}</p>
+      <div class="linha" style="flex-wrap:wrap;gap:16px">
+        <label style="margin:0;display:flex;gap:6px;align-items:center;color:var(--texto)"><input type="checkbox" data-r="${r.id}" data-c="ativo" style="width:auto" ${r.ativo ? 'checked' : ''}>Ligado</label>
+        <label style="margin:0">Modo</label><select data-r="${r.id}" data-c="modo" style="width:auto"><option value="automatico" ${r.modo === 'automatico' ? 'selected' : ''}>Automático</option><option value="rascunho" ${r.modo === 'rascunho' ? 'selected' : ''}>Rascunho (eu aprovo)</option></select>
+        <label style="margin:0">Cérebro</label><select data-r="${r.id}" data-c="modelo" style="width:auto">
+          <option value="" ${!r.modelo ? 'selected' : ''}>O mesmo de Ajustes</option>
+          <option value="claude-haiku-5-5" ${r.modelo === 'claude-haiku-5-5' ? 'selected' : ''}>Haiku (rápido e barato)</option>
+          <option value="claude-sonnet-5-5" ${r.modelo === 'claude-sonnet-5-5' ? 'selected' : ''}>Sonnet (mais cuidadoso)</option>
+          <option value="claude-opus-5-5" ${r.modelo === 'claude-opus-5-5' ? 'selected' : ''}>Opus (o mais caprichado)</option></select></div>
+      <details style="margin-top:10px"><summary>Manual do ramal ${r.manualEditado ? '<span class="sub">(editado pelo senhor)</span>' : ''}</summary>
+        <textarea data-r="${r.id}" data-c="manual" rows="12" style="margin-top:8px">${esc(r.manual)}</textarea>
+        <button class="botao secundario pequeno" data-padrao="${r.id}" style="margin-top:6px">Voltar ao manual original</button></details>
+      <details style="margin-top:6px"><summary>Ferramentas e conexão deste ramal</summary>
+        <p class="sub">Ferramentas que este agente pode usar: ${r.ferramentas.map(esc).join(', ') || 'nenhuma'}.</p>
+        <label>Link de conector exclusivo deste ramal (para um agente do Claude Console), só com as ferramentas do setor</label>
+        <div class="linha"><input readonly value="${esc(r.conector)}"><button class="botao secundario pequeno" data-copiar="${esc(r.conector)}">Copiar</button></div>
+        <button class="botao secundario pequeno" data-novotoken="${r.id}" style="margin-top:6px">Gerar link novo (o antigo para de funcionar)</button></details>
+    </div>`;
+  };
+  const casos = D.casos.abertos;
+  $('#conteudo').innerHTML = `
+    <div class="cartao"><h4>A Central como central telefônica</h4>
+      <p class="sub">Quem escreve no WhatsApp passa primeiro pela Recepção, que identifica a pessoa e o assunto e transfere ao ramal certo. Cada ramal tem o seu agente, o seu manual e só as ferramentas do seu setor. Um Fiscal confere cada resposta antes de sair. Cada pessoa tem um caso aberto: se ela some e volta, continua com o mesmo ramal, sem recomeçar.</p>
+      ${D.ligado ? '<span class="selo verde">Ramais ligados: são eles que respondem o WhatsApp</span> <button class="botao secundario pequeno" id="btn-desligar-ramais" style="margin-left:8px">Voltar para o cérebro API</button>' : `<p class="aviso">Hoje quem responde é ${esc(({ pro: 'a tarefa agendada do Plano Pro', api: 'o cérebro API (um atendente só)', agentes: 'a fila de agentes' })[R.funcoes.ajustes.cerebro] || R.funcoes.ajustes.cerebro)}. Rode as simulações abaixo, confira e depois ligue os ramais.</p><button class="botao pequeno" id="btn-ligar-ramais" style="margin-top:8px">Ligar os ramais</button>`}
+    </div>
+    <div class="cartao"><h4>Saúde do WhatsApp hoje</h4>
+      <p class="sub">Quedas da conexão: <b>${w.hoje.quedas || 0}</b> · mensagens que não abriram: <b>${w.hoje.naoAbriram || 0}</b> · recuperadas pelo reenvio: <b>${w.hoje.recuperadas || 0}</b> · respondidas depois de uma queda: <b>${w.hoje.respondidasDepois || 0}</b> · contatos com código traduzido para telefone: <b>${w.contatosTraduzidos || 0}</b></p>
+      ${(w.ultimasQuedas || []).length ? `<p class="sub">Últimas quedas: ${w.ultimasQuedas.slice(0, 5).map((q) => `${quando(q.quando)} (${esc(q.motivo)})`).join(' · ')}</p>` : ''}</div>
+    ${RAMAIS_EDIT.map((r, i) => cartao(r, i)).join('')}
+    <div class="cartao">
+      <label style="display:flex;gap:6px;align-items:center;color:var(--texto)"><input type="checkbox" id="so-asaas" style="width:auto" ${D.opcoes.somenteAsaas ? 'checked' : ''}>Enviar aos alunos só links do Asaas (link da Stripe vem para mim antes)</label>
+      <div class="linha" style="flex-wrap:wrap;margin-top:8px"><label style="margin:0">Quando eu ou a equipe escrevemos numa conversa, os agentes ficam em silêncio nela por</label><input id="pausa-h" type="number" min="0" max="48" value="${D.opcoes.pausaHumanoHoras}" style="width:80px;flex:none"><span>horas</span></div>
+      <div class="acoes" style="margin-top:12px"><button class="botao" id="btn-salvar-ramais">Salvar os ramais</button><span class="sub" id="ok-ramais"></span></div>
+    </div>
+    <div class="cartao"><h4>Casos abertos (${casos.length})</h4>
+      ${casos.map((c) => `<div class="item"><div><b>${esc(c.nome || c.contato)}</b> · ${esc(nomeRamal(c.ramal))}<div class="sub" style="margin:0">${c.proximoPasso ? 'Próximo passo: ' + esc(c.proximoPasso) + ' · ' : ''}${esc(c.bilhete || '')} · ${quando(c.atualizado)}</div></div>
+        <div class="acoes"><button class="botao secundario pequeno" data-concluir="${esc(c.contato)}">Concluir</button></div></div>`).join('') || '<div class="vazio">Nenhum caso aberto.</div>'}
+    </div>
+    <div class="cartao" id="cartao-captacao"><h4>Captação de inscrições (ramal de Admissões)</h4><div class="vazio">Carregando...</div></div>
+    <div class="cartao"><h4>Simulações (envio desligado)</h4>
+      <p class="sub">Conversas de teste que passam pela Recepção, pelo ramal e pelo Fiscal, sem mandar nada a ninguém e com dados fictícios. Usa poucos créditos do Claude. Rode antes de ligar os ramais e depois de mudar um manual.</p>
+      <button class="botao pequeno" id="btn-simular">Rodar todas as simulações</button> <span class="sub" id="sim-total"></span>
+      <div id="sim-lista" style="margin-top:10px">${D.cenarios.map((c) => `<div class="item" id="sim-${c.id}"><div><b>${esc(c.titulo)}</b><div class="sub" style="margin:0">"${esc(c.mensagens.at(-1))}" · esperado: ${esc(c.esperaRamal === null ? 'a recepção responde' : c.esperaRamal === 'ignorar' ? 'não responder' : nomeRamal(c.esperaRamal))}</div><div class="sub" style="margin:0" data-res="${c.id}"></div></div></div>`).join('')}</div>
+    </div>`;
+  const ler = () => document.querySelectorAll('[data-r][data-c]').forEach((el) => {
+    const r = RAMAIS_EDIT.find((x) => x.id === el.dataset.r);
+    r[el.dataset.c] = el.type === 'checkbox' ? el.checked : el.value;
+  });
+  $('#btn-salvar-ramais').onclick = async () => {
+    ler();
+    try {
+      await api('/api/ramais/salvar', { ramais: RAMAIS_EDIT.map(({ id, ativo, modo, modelo, manual }) => ({ id, ativo, modo, modelo, manual })), somenteAsaas: $('#so-asaas').checked, pausaHumanoHoras: Number($('#pausa-h').value) });
+      RAMAIS_EDIT = null; render(); setTimeout(() => { if ($('#ok-ramais')) $('#ok-ramais').textContent = 'Salvo!'; }, 50);
+    } catch (e) { alert(e.message); }
+  };
+  document.querySelectorAll('[data-padrao]').forEach((b) => (b.onclick = () => { ler(); const r = RAMAIS_EDIT.find((x) => x.id === b.dataset.padrao); r.manual = r.manualPadrao; render(); }));
+  document.querySelectorAll('[data-copiar]').forEach((b) => (b.onclick = async () => { try { await navigator.clipboard.writeText(b.dataset.copiar); b.textContent = 'Copiado!'; } catch { prompt('Copie o link:', b.dataset.copiar); } }));
+  document.querySelectorAll('[data-novotoken]').forEach((b) => (b.onclick = async () => { if (!confirm('Gerar link novo? O link antigo deste ramal para de funcionar.')) return; await api('/api/ramais/salvar', { ramais: [{ id: b.dataset.novotoken, novoToken: true }] }); RAMAIS_EDIT = null; render(); }));
+  document.querySelectorAll('[data-concluir]').forEach((b) => (b.onclick = async () => { await api('/api/ramais/caso/concluir', { contato: b.dataset.concluir }); render(); }));
+  if ($('#btn-ligar-ramais')) $('#btn-ligar-ramais').onclick = async () => { if (!confirm('Ligar os ramais? A partir de agora a Recepção e os ramais respondem o WhatsApp.')) return; await api('/api/ajustes', { cerebro: 'ramais' }); await carregarResumo(); RAMAIS_EDIT = null; render(); };
+  if ($('#btn-desligar-ramais')) $('#btn-desligar-ramais').onclick = async () => { await api('/api/ajustes', { cerebro: 'api' }); await carregarResumo(); RAMAIS_EDIT = null; render(); };
+  const montarCaptacao = async () => {
+    const K = await api('/api/captacao');
+    const nomeSit = { aguardando_pagamento: 'Aguardando pagamento', incompleta: 'Cadastro incompleto', paga: 'Paga', encerrada: 'Encerrada' };
+    const corSit = { aguardando_pagamento: 'amarelo', incompleta: 'amarelo', paga: 'verde', encerrada: 'cinza' };
+    $('#cartao-captacao').innerHTML = `<h4>Captação de inscrições (ramal de Admissões)</h4>
+      <p class="sub">A Central confere de hora em hora quem se inscreveu pelo link do Sistema SEMINAD, mesmo sem ter passado pelo WhatsApp. Quem não pagou a inscrição recebe um contato gentil (até 2 lembretes); quem pagou recebe as boas-vindas e o senhor é avisado para liberar o acesso. Funciona no modo da função "Captação de inscrições" (hoje: <b>${esc({ desligado: 'Desligada', rascunho: 'Rascunho, o senhor aprova', automatico: 'Automática' }[K.modo] || K.modo)}</b>, mude em Funções) e só nos dias e horários de envio.</p>
+      ${K.endpointInscricoes === 'existe' ? '<span class="selo verde">Lista de inscrições do Sistema ligada (inclui cadastros incompletos)</span>' : '<p class="aviso">Por enquanto a Central só enxerga quem concluiu o cadastro e não pagou a inscrição. Cadastros que pararam no meio aparecem quando o TI liberar a lista de inscrições.</p>'}
+      ${K.ultimoErro ? `<p class="aviso">Último erro: ${esc(K.ultimoErro.mensagem)}</p>` : ''}
+      <label>Link do grupo do WhatsApp da nova turma presencial (vai nas boas-vindas de quem pagou)</label><input id="cap-grupo" value="${esc(K.config.linkGrupoPresencial)}" placeholder="https://chat.whatsapp.com/...">
+      <div class="linha" style="flex-wrap:wrap;margin-top:8px"><label style="margin:0">Lembretes depois de</label><input id="cap-dias" value="${esc(K.config.lembretesDias.join(', '))}" style="width:90px;flex:none"><span>dias</span></div>
+      <div class="acoes" style="margin-top:10px"><button class="botao secundario pequeno" id="cap-salvar">Salvar</button><button class="botao pequeno" id="cap-verificar">Verificar agora</button><span class="sub" id="cap-ok">${K.ultimaVerificacao ? 'Última verificação: ' + quando(K.ultimaVerificacao) : 'Ainda não verificou'}</span></div>
+      <h4 style="margin-top:14px">Inscrições acompanhadas (${K.inscricoes.length})</h4>
+      ${K.inscricoes.map((x) => `<div class="item"><div><b>${esc(x.nome)}</b> <span class="selo ${corSit[x.status] || 'cinza'}">${esc(nomeSit[x.status] || x.status)}</span><div class="sub" style="margin:0">${esc(x.titulo || '')}${x.valor ? ' · ' + esc(x.valor) : ''} · tel. ${esc(x.telefone || 'sem telefone')} · lembretes: ${(x.lembretes || []).length}</div></div>
+        <div class="acoes">${x.status !== 'encerrada' && x.status !== 'paga' ? `<button class="botao secundario pequeno" data-cap-encerrar="${esc(x.chave)}">Parar de acompanhar</button>` : ''}</div></div>`).join('') || '<div class="vazio">Nenhuma inscrição em acompanhamento.</div>'}`;
+    $('#cap-salvar').onclick = async () => { await api('/api/captacao/config', { linkGrupoPresencial: $('#cap-grupo').value, lembretesDias: $('#cap-dias').value.split(/[,; ]+/).filter(Boolean).map(Number) }); $('#cap-ok').textContent = 'Salvo!'; };
+    $('#cap-verificar').onclick = async () => {
+      $('#cap-ok').textContent = 'Verificando...';
+      try { const r = await api('/api/captacao/verificar', {}); $('#cap-ok').textContent = r.erro ? 'Erro: ' + r.erro : `Novas: ${r.novas.length} · pagas: ${r.pagas.length} · contatos: ${r.lembretes.length}${r.pulados.length ? ' · pulados: ' + r.pulados.join('; ') : ''}`; setTimeout(montarCaptacao, 2500); }
+      catch (e) { $('#cap-ok').textContent = 'Erro: ' + e.message; }
+    };
+    document.querySelectorAll('[data-cap-encerrar]').forEach((b) => (b.onclick = async () => { if (!confirm('Parar de acompanhar esta inscrição?')) return; await api('/api/captacao/marcar', { chave: b.dataset.capEncerrar, status: 'encerrada' }); montarCaptacao(); }));
+  };
+  montarCaptacao().catch((e) => { $('#cartao-captacao').innerHTML = '<h4>Captação de inscrições</h4><p class="aviso">' + esc(e.message) + '</p>'; });
+  $('#btn-simular').onclick = async () => {
+    const b = $('#btn-simular'); b.disabled = true; let ok = 0, n = 0;
+    for (const c of D.cenarios) {
+      const out = document.querySelector(`[data-res="${c.id}"]`); out.textContent = 'Rodando...';
+      try {
+        const r = await api('/api/ramais/simular', { id: c.id }); n++; if (r.passou) ok++;
+        out.innerHTML = `${r.passou ? '<span class="selo verde">Passou</span>' : `<span class="selo vermelho">Falhou: ${esc(r.erros.join('; '))}</span>`} foi para <b>${esc(r.ramal ? nomeRamal(r.ramal) : 'resposta da recepção')}</b> em ${r.segundos}s<br>Resposta: ${esc(r.resposta || '(nenhuma)')}${r.encaminhar ? `<br>Ao senhor: ${esc(r.encaminhar)}` : ''}`;
+      } catch (e) { n++; out.textContent = 'Erro: ' + e.message; }
+      $('#sim-total').textContent = `${ok} de ${n} passaram`;
+    }
+    b.disabled = false;
+  };
+}
+TELAS.ramais = { titulo: 'Ramais', render: telaRamais };
+window.addEventListener('hashchange', () => { if (!location.hash.startsWith('#ramais')) RAMAIS_EDIT = null; });
+
+window.addEventListener('hashchange', () => { if (!location.hash.startsWith('#agentes')) FILA_EDIT = null; });
+
+
+carregarResumo().then(render);
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => {});
+</script>
+</body>
+</html>
