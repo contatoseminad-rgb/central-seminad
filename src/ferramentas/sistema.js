@@ -60,7 +60,7 @@ export default {
           return { ok: true, aluno: al.nome, ...r };
         }
       } catch (e) {
-        if (e.status === 404) return { erro: 'O Sistema ainda não tem essa função publicada, ou a parcela/plano não existe.' };
+        if (e.status === 404) return { erro: 'O Sistema ainda não tem essa função publicada, ou a parcela/plano não existe.', aluno: al.nome, alunoId: al.id, telefone: al.telefone || al.phone || null };
         if (e.status === 403) return { erro: 'O token da Central não tem o escopo para essa ação. Crie um token novo marcando "Dar baixa manual" e "Criar, alterar e congelar parcelas".' };
         return { erro: e.message };
       }
