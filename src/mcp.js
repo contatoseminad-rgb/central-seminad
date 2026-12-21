@@ -22,7 +22,7 @@ function criarServidor(permitidas = null) {
       { title: f.titulo, description: f.descricao, inputSchema: f.parametros },
       async (args) => {
         try {
-          const resultado = await f.executar(args || {});
+          const resultado = await f.executar(args || {}, { ramal: !!permitidas });
           if (resultado && resultado.__conteudo) return { content: resultado.__conteudo };
           return { content: [{ type: 'text', text: JSON.stringify(resultado, null, 2) }] };
         } catch (e) {

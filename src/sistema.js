@@ -33,7 +33,7 @@ export async function api(caminho, { metodo = 'GET', corpo, semCache = false } =
   const j = await r.json().catch(() => ({}));
   if (!r.ok) {
     const e = new Error(
-      r.status === 401 ? 'O token do Sistema SEMINAD é inválido ou foi revogado. Gere outro em Administrador › API.' : r.status === 403 ? `O token do sistema não tem permissão para isso (${j.detail || 'escopo'}). Marque os 4 escopos ao criar o token.` : r.status === 404 ? j.detail || 'Não encontrado no sistema.' : j.detail || `O sistema respondeu ${r.status}.`
+      r.status === 401 ? 'O token do Sistema SEMINAD é inválido ou foi revogado. Gere outro em Administrador › API.' : r.status === 403 ? `O token do sistema não tem permissão para isso (${j.detail || 'escopo'}). Marque todos os escopos ao criar o token.` : r.status === 404 ? j.detail || 'Não encontrado no sistema.' : j.detail || `O sistema respondeu ${r.status}.`
     );
     e.status = r.status;
     throw e;
