@@ -1,6 +1,6 @@
 {
   "name": "central-seminad",
-  "version": "5.0.0",
+  "version": "5.1.0",
   "description": "Central de Staff SEMINAD",
   "type": "module",
   "main": "src/server.js",

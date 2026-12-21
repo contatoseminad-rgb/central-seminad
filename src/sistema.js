@@ -46,7 +46,7 @@ export async function buscarAluno(identificador) {
   try {
     return await api(`alunos/buscar/?identificador=${encodeURIComponent(String(identificador).trim())}`);
   } catch (e) {
-    if (e.status === 404) return null;
+    if (e.status === 404 || e.status === 409) return null; // 409: mais de um aluno com esse nome
     throw e;
   }
 }
@@ -59,6 +59,12 @@ export async function alunoDoWhatsapp(jid) {
   const tentativas = [local, '55' + local];
   if (local.length === 10) tentativas.push(local.slice(0, 2) + '9' + local.slice(2));
   if (local.length === 11) tentativas.push(local.slice(0, 2) + local.slice(3));
+  // v5.1: o Sistema compara o telefone escrito do jeito que foi cadastrado; tenta também os formatos mais comuns
+  for (const n of [...tentativas]) {
+    if (n.length !== 10 && n.length !== 11) continue;
+    const dd = n.slice(0, 2), r = n.slice(2), a = r.slice(0, r.length - 4), b = r.slice(-4);
+    tentativas.push(`(${dd}) ${a}-${b}`, `${dd} ${a}-${b}`, `${dd} ${a} ${b}`, `(${dd})${a}-${b}`, `${dd}${a}-${b}`);
+  }
   for (const t of [...new Set(tentativas)]) {
     const a = await buscarAluno(t);
     if (a && chave(a.telefone) === chave(local)) return a;

@@ -21,6 +21,7 @@ const chaveTel = (t) => {
 };
 const comDDI = (t) => {
   const d = so(t);
+  if (String(t).trim().startsWith('+')) return '+' + d; // número do exterior: mantém como veio
   return d.length <= 11 ? '55' + d : d;
 };
 

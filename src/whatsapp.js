@@ -183,8 +183,10 @@ export async function conectarWhatsapp() {
       }
       tentativas += 1;
       if (tentativas > 5) {
-        Object.assign(estado, { situacao: 'desconectado', codigo: null, erro: 'Não foi possível conectar. Tente de novo pelo painel.' });
+        // v5.1: não desiste mais. Continua tentando sozinho a cada 5 minutos.
+        Object.assign(estado, { situacao: 'conectando', codigo: null, erro: 'A conexão caiu. Tentando de novo sozinho a cada 5 minutos.' });
         tentativas = 0;
+        setTimeout(() => conectarWhatsapp().catch((e) => console.error('[whatsapp]', e.message)), 5 * 60 * 1000);
         return;
       }
       estado.situacao = 'conectando';
@@ -269,8 +271,9 @@ export async function desconectarWhatsapp() {
 export async function resolverDestino(destino) {
   if (!sock || estado.situacao !== 'conectado') throw new Error('O WhatsApp não está conectado. Abra o painel e escaneie o QR Code.');
   if (String(destino).includes('@')) return destino;
+  const internacional = String(destino).trim().startsWith('+');
   let digitos = String(destino).replace(/\D/g, '');
-  if (digitos.length === 10 || digitos.length === 11) digitos = '55' + digitos; // número brasileiro sem o 55
+  if (!internacional && (digitos.length === 10 || digitos.length === 11)) digitos = '55' + digitos; // número brasileiro sem o 55
   const [achado] = await sock.onWhatsApp(digitos);
   if (!achado?.exists) throw new Error(`O número ${digitos} não tem WhatsApp.`);
   return achado.jid;
@@ -303,11 +306,10 @@ export async function enviarAudio(destino, idAudio) {
 export async function enviarTexto(destino, texto, { doAtendente = false } = {}) {
   const jid = await resolverDestino(destino);
   const messageId = generateMessageIDV2(sock.user?.id);
-  if (doAtendente) {
-    if (idsDoAtendente.size > 5000) idsDoAtendente.clear();
-    idsDoAtendente.add(messageId);
-  }
-  else equipeRespondeu(jid, texto); // enviada por você pelo Claude: o atendente não atropela
+  // v5.1: tudo o que sai pela própria Central (atendente, filas, Claude pelo conector) fica marcado,
+  // para o eco não ser confundido com o Diretor escrevendo pelo celular. Só o celular pausa o atendente.
+  if (idsDoAtendente.size > 5000) idsDoAtendente.clear();
+  idsDoAtendente.add(messageId);
   const enviada = await sock.sendMessage(jid, { text: texto }, { messageId });
   lembrarEnviada(enviada);
   registrarMensagem({ jid, nome: null, id: enviada.key.id, deMim: true, texto, horario: Date.now() });

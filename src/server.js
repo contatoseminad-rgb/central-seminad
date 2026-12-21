@@ -175,6 +175,7 @@ app.get('/api/ramais', exigeLogin, rota((req) => ({
 })));
 app.post('/api/ramais/salvar', exigeLogin, rota((req) => salvarRamais(req.body || {})));
 app.post('/api/ramais/caso/concluir', exigeLogin, rota((req) => concluirCasoPeloDiretor(String(req.body?.contato || ''))));
+app.get('/api/confirmacao', exigeLogin, rota(async () => (await import('./confirmacao.js')).painelConfirmacao()));
 app.get('/api/captacao', exigeLogin, rota(async () => (await import('./captacao.js')).painelCaptacao()));
 app.post('/api/captacao/config', exigeLogin, rota(async (req) => (await import('./captacao.js')).salvarConfigCaptacao(req.body || {})));
 app.post('/api/captacao/verificar', exigeLogin, rota(async () => (await import('./captacao.js')).verificarInscricoes({ forcar: true })));
@@ -429,7 +430,6 @@ app.use((_req, res) => res.status(404).send('Página não encontrada'));
 
 app.listen(PORTA, () => {
   console.log(`[painel] no ar em http://localhost:${PORTA} (${mcp.total} ferramentas no conector)`);
-  console.log(`[painel] senha: ${SENHA}`);
   if (USA_TUNEL) abrirTunel(PORTA);
   ligarAvisosDaLoja({
   cliente: (contato, texto) => enviarTexto(contato, texto, { doAtendente: true }),
@@ -445,5 +445,6 @@ app.listen(PORTA, () => {
 });
 iniciarAgendador();
 import('./captacao.js').then((m) => m.iniciarCaptacao()).catch((e) => console.error('[captacao]', e.message));
+import('./confirmacao.js').then((m) => m.iniciarConfirmacao()).catch((e) => console.error('[confirmacao]', e.message));
   if (temSessaoSalva()) conectarWhatsapp().catch((e) => console.error('[whatsapp]', e.message));
 });

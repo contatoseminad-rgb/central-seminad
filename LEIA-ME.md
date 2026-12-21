@@ -144,3 +144,13 @@ Tudo o que é seu (WhatsApp conectado, senha, chaves, histórico, agenda, conhec
 
 ## Mudar o que a Central sabe
 Menu Conhecimento (o arquivo fica em `Documentos\Central SEMINAD - dados\conhecimento.md`).
+
+## Versão 5.1 (21/12/2026)
+- Mensagens enviadas pela própria Central ou pelo Claude (conector) não pausam mais o atendente. Antes, cada envio por fora deixava a conversa 2 horas sem resposta automática.
+- Só mensagem escrita pelo celular do SEMINAD pausa o atendente naquela conversa.
+- Saudações ("a paz do Senhor", "bom dia") nunca ficam sem resposta.
+- Aluno é achado no Sistema mesmo com o telefone cadastrado com espaços ou parênteses.
+- Nova função "Avisar pagamento registrado": de hora em hora, quando o Sistema registra o pagamento de uma parcela, a Central agradece ao aluno.
+- Números do exterior (+34, +54) não ganham mais o 55 do Brasil.
+- O WhatsApp não desiste de reconectar: tenta de novo sozinho a cada 5 minutos.
+- A senha do painel não aparece mais no registro do Railway.

@@ -1199,6 +1199,13 @@ async function atenderComRamais(info, acoes) {
     if (!ramalId || !IDS_ATENDIMENTO.includes(ramalId)) {
       const rec = await recepcionar({ jid, nome, acoes, mensagens });
       contarRamal('recepcao', 'atendimentos');
+      if (rec.ignorar && pareceSaudacao(mensagens)) {
+        // v5.1: saudação ("a paz do Senhor", "bom dia") nunca fica sem resposta: o cérebro geral responde
+        const res = await gerarComClaude({ jid, nome, acoes, mensagens });
+        if (motivoParaNaoAgir(jid, info)) return;
+        await entregar({ jid, nome, res: { ...res, texto: fiscalizar(res.texto).texto }, acoes });
+        return;
+      }
       if (rec.ignorar) {
         const c = (estado.get().conversas[jid] ||= {});
         c.ignoradaAte = historico(jid, 1)[0]?.horario || Date.now();
@@ -1246,6 +1253,14 @@ async function atenderComRamais(info, acoes) {
   }
 }
 
+// v5.1: saudações nunca são ignoradas
+const SAUDACAO = /(paz do senhor|gra[çc]a e paz|bom dia|boa tarde|boa noite|\bol[áa]\b|\boi\b|tudo bem|deus aben[çc]o)/i;
+function pareceSaudacao(mensagens) {
+  const ult = mensagens.at(-1);
+  const t = typeof ult?.content === 'string' ? ult.content : JSON.stringify(ult?.content || '');
+  return SAUDACAO.test(t);
+}
+
 // ---------- v5.0: depois de uma queda, responde quem ficou esperando ----------
 export async function varrerPendentes({ horas = 6, limite = 20 } = {}) {
   if (!['api', 'ramais', 'agentes'].includes(ajustes().cerebro)) return 0;
@@ -1255,7 +1270,7 @@ export async function varrerPendentes({ horas = 6, limite = 20 } = {}) {
     .filter((c) => {
       const ult = c.mensagens.at(-1);
       if (!ult || ult.deMim || ult.horario < corte || ocupado.has(c.jid) || timers.has(c.jid)) return false;
-      if ((estado.get().conversas[c.jid]?.ignoradaAte || 0) >= ult.horario) return false; // a recepção já decidiu não responder
+      if ((estado.get().conversas[c.jid]?.ignoradaAte || 0) >= ult.horario && !SAUDACAO.test(ult.texto || '')) return false; // a recepção já decidiu não responder
       if (rascunhos.has(c.jid)) return false; // já há resposta esperando a aprovação do Diretor
       return !motivoParaNaoAgir(c.jid, { nome: c.nome });
     })
