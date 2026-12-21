@@ -65,8 +65,8 @@ export default {
         return { erro: e.message };
       }
     }
-    if (!a.contato) return { erro: 'Informe o contato.' };
-    const al = await alunoDoWhatsapp(a.contato);
+    if (!a.contato && !a.identificador) return { erro: 'Informe o contato.' };
+    const al = a.identificador ? await buscarAluno(a.identificador) : await alunoDoWhatsapp(a.contato);
     if (!al) return { naoEncontrado: true, aviso: 'Não há cadastro no sistema com o número deste WhatsApp. Peça que confirme com a secretaria.' };
     if (a.acao === 'aluno') return resumoAluno(al);
     if (a.acao === 'notas') return resumoNotas(await notas(al.id));
