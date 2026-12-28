@@ -1327,3 +1327,33 @@ export async function simularCenario(cen) {
   if (fiscalizar(texto).problemas.length) erros.push('o fiscal ainda encontrou problema');
   return { id: cen.id, titulo: cen.titulo, passou: !erros.length, erros, ramal: ramalObtido, resposta: texto, encaminhar, ferramentas: executadas, fiscal, segundos: Math.round((Date.now() - inicio) / 100) / 10 };
 }
+
+
+// v5.3: diagnóstico (só escreve no log, não envia nada): por que cada conversa à espera não foi respondida
+export function diagnosticarPendentes({ horas = 72 } = {}) {
+  const corte = Date.now() - horas * 3600e3;
+  const linhas = [];
+  for (const c of conversasBrutas()) {
+    const ult = c.mensagens.at(-1);
+    if (!ult || ult.deMim || ult.horario < corte) continue;
+    if (!c.jid.endsWith('@s.whatsapp.net') && !c.jid.endsWith('@lid')) continue;
+    const conv = estado.get().conversas[c.jid] || {};
+    const msgs = montarMensagens(c.jid);
+    linhas.push({
+      jid: c.jid,
+      nome: c.nome,
+      esperandoMin: Math.round((Date.now() - ult.horario) / 60000),
+      motivo: motivoParaNaoAgir(c.jid, { nome: c.nome }) || 'nenhum',
+      ocupado: ocupado.has(c.jid),
+      timer: timers.has(c.jid),
+      ignoradaAte: conv.ignoradaAte || null,
+      pausadoAte: conv.pausadoAte || null,
+      mensagensMontadas: msgs.length,
+      ultimoPapel: msgs.at(-1)?.role || null,
+      ehDiretor: ehDiretor(c.jid),
+    });
+  }
+  console.log('[diagnostico] cerebro=' + ajustes().cerebro + ' modo=' + modoDe(FUNCAO) + ' pendentes=' + linhas.length);
+  for (const l of linhas) console.log('[diagnostico] ' + JSON.stringify(l));
+  return linhas;
+}
