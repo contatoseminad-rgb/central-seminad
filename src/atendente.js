@@ -594,7 +594,9 @@ export function aoReceberMensagem(info, acoes) {
     processando.set(info.jid, [...(processando.get(info.jid) || []), p]);
     p.finally(() => processando.set(info.jid, (processando.get(info.jid) || []).filter((x) => x !== p)));
   }
-  if (motivoParaNaoAgir(info.jid, info)) return;
+  const motivoTrace = motivoParaNaoAgir(info.jid, info);
+  console.log('[trace] recebida', info.jid, 'motivo=' + (motivoTrace || 'nenhum'), 'recuperada=' + !!info.recuperada);
+  if (motivoTrace) return;
   clearTimeout(timers.get(info.jid));
   timers.set(info.jid, setTimeout(() => responder(info, acoes).catch((e) => console.error('[atendente]', e.message)), ESPERA_MS));
 }
@@ -631,10 +633,12 @@ function comandoDoDiretor(info, acoes) {
 async function responder(info, acoes) {
   const { jid } = info;
   timers.delete(jid);
+  console.log('[trace] responder', jid, 'ocupado=' + ocupado.has(jid));
   if (ocupado.has(jid)) return aoReceberMensagem({ ...info, horario: Date.now() }, acoes);
-  if (motivoParaNaoAgir(jid, info)) return;
+  if (motivoParaNaoAgir(jid, info)) return console.log('[trace] responder parou', jid, motivoParaNaoAgir(jid, info));
   await Promise.allSettled(processando.get(jid) || []);
   const mensagens = montarMensagens(jid);
+  console.log('[trace] mensagens', jid, mensagens.length, mensagens.at(-1)?.role);
   if (!mensagens.length || mensagens.at(-1).role !== 'user') return;
   if (ajustes().cerebro === 'agentes') return atenderComFila(info, acoes);
   if (ajustes().cerebro === 'ramais') return atenderComRamais(info, acoes);
@@ -1188,16 +1192,20 @@ async function atenderComRamais(info, acoes) {
   ocupado.add(jid);
   let digitando = false;
   try {
+    console.log('[trace] ramais inicio', jid);
     if (modoDe(FUNCAO) === 'automatico') {
       digitando = true;
       await acoes.marcarLida?.();
       await acoes.digitando?.(true);
     }
+    console.log('[trace] ramais marcou lida', jid);
     let caso = casoAberto(jid);
     let ramalId = caso?.ramal || null;
     let bilhete = caso?.bilhete || '';
     if (!ramalId || !IDS_ATENDIMENTO.includes(ramalId)) {
+      console.log('[trace] recepcao inicio', jid);
       const rec = await recepcionar({ jid, nome, acoes, mensagens });
+      console.log('[trace] recepcao fim', jid, JSON.stringify({ ramal: rec.ramal, ignorar: rec.ignorar, temTexto: !!rec.texto }));
       contarRamal('recepcao', 'atendimentos');
       if (rec.ignorar && pareceSaudacao(mensagens)) {
         // v5.1: saudação ("a paz do Senhor", "bom dia") nunca fica sem resposta: o cérebro geral responde
