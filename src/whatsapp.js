@@ -16,7 +16,7 @@ import {
   proto,
 } from 'baileys';
 import { registrarMensagem } from './store.js';
-import { aoReceberMensagem, diagnosticarPendentes, equipeRespondeu, varrerPendentes } from './atendente.js';
+import { aoReceberMensagem, diagnosticarPendentes, equipeRespondeu, iniciarVarreduraPeriodica, varrerPendentes } from './atendente.js';
 import { guardarLid, usarBuscaDoWhatsapp, ehLid } from './lids.js';
 import { anotarQueda, anotarNaoAbriu, anotarRecuperada } from './sentinela.js';
 
@@ -171,6 +171,7 @@ export async function conectarWhatsapp() {
       // v5.0: depois de reconectar, responde quem ficou esperando durante a queda
       setTimeout(() => varrerPendentes({ horas: HORAS_RECUPERAR }).catch((e) => console.error('[atendente] varredura:', e.message)), 25000);
       setTimeout(() => { try { diagnosticarPendentes(); } catch (e) { console.error('[diagnostico]', e.message); } }, 20000);
+      iniciarVarreduraPeriodica();
     }
     if (connection === 'close') {
       const codigo = lastDisconnect?.error?.output?.statusCode;

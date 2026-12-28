@@ -1270,14 +1270,15 @@ function pareceSaudacao(mensagens) {
 }
 
 // ---------- v5.0: depois de uma queda, responde quem ficou esperando ----------
-export async function varrerPendentes({ horas = 6, limite = 20 } = {}) {
+export async function varrerPendentes({ horas = 6, limite = 20, esperaMin = 0, motivo = '' } = {}) {
   if (!['api', 'ramais', 'agentes'].includes(ajustes().cerebro)) return 0;
   const corte = Date.now() - horas * 3600e3;
+  const esperaCorte = Date.now() - esperaMin * 60e3;
   const rascunhos = new Set(listarAprovacoes().map((a) => a.contato));
   const lista = conversasBrutas()
     .filter((c) => {
       const ult = c.mensagens.at(-1);
-      if (!ult || ult.deMim || ult.horario < corte || ocupado.has(c.jid) || timers.has(c.jid)) return false;
+      if (!ult || ult.deMim || ult.horario < corte || ult.horario > esperaCorte || ocupado.has(c.jid) || timers.has(c.jid)) return false;
       if ((estado.get().conversas[c.jid]?.ignoradaAte || 0) >= ult.horario && !SAUDACAO.test(ult.texto || '')) return false; // a recepção já decidiu não responder
       if (rascunhos.has(c.jid)) return false; // já há resposta esperando a aprovação do Diretor
       return !motivoParaNaoAgir(c.jid, { nome: c.nome });
@@ -1290,7 +1291,7 @@ export async function varrerPendentes({ horas = 6, limite = 20 } = {}) {
   }
   if (lista.length) {
     anotarRespondidaDepois(lista.length);
-    registrar('secretaria', 'Respondendo quem esperou durante a queda do WhatsApp', `${lista.length} conversa(s)`);
+    registrar('secretaria', motivo || 'Respondendo quem esperou durante a queda do WhatsApp', `${lista.length} conversa(s)`);
   }
   return lista.length;
 }
@@ -1364,4 +1365,16 @@ export function diagnosticarPendentes({ horas = 72 } = {}) {
   console.log('[diagnostico] cerebro=' + ajustes().cerebro + ' modo=' + modoDe(FUNCAO) + ' pendentes=' + linhas.length);
   for (const l of linhas) console.log('[diagnostico] ' + JSON.stringify(l));
   return linhas;
+}
+
+
+// v5.3: a cada 10 minutos, quem espera há mais de 30 minutos (nas últimas 24 horas) recebe resposta
+let varreduraPeriodica = null;
+export function iniciarVarreduraPeriodica() {
+  if (varreduraPeriodica) return;
+  varreduraPeriodica = setInterval(() => {
+    varrerPendentes({ horas: 24, esperaMin: 30, limite: 10, motivo: 'Respondendo quem esperava há mais de 30 minutos' }).catch((e) =>
+      console.error('[atendente] varredura periódica:', e.message)
+    );
+  }, 10 * 60 * 1000);
 }
