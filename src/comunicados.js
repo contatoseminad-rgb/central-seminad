@@ -10,6 +10,7 @@ import { todosGruposPresenciais } from './academico.js';
 import { lerDocumento } from './documentos.js';
 import { ajustes } from './funcoes.js';
 import { listarEquipe } from './equipe.js';
+import { todasPessoas } from './crm.js';
 
 const dados = arquivoJson('comunicados', { lista: [] });
 const so = (t) => String(t || '').replace(/\D/g, '');
@@ -53,6 +54,20 @@ async function montarDestinos(c) {
     const gs = (await listarGrupos({ novo: true })).filter(casaGrupo);
     return gs.map((g) => ({ destino: g.id, nome: `Grupo ${g.nome}`, grupo: true }));
   }
+  // Quem nunca recebe comunicado: marcas de não enviar, não cobrar, cancelados/rescindidos e números ignorados
+  const bloqTel = new Set();
+  const bloqJid = new Set();
+  for (const f of todasPessoas()) {
+    if (!(f.tags || []).some((t) => /nao-enviar|nao-cobrar|matricula-cancelada|contrato-rescindido/.test(t))) continue;
+    const k = chaveTel(f.telefone);
+    if (k) bloqTel.add(k);
+    if (f.contato) bloqJid.add(f.contato);
+  }
+  for (const x of String(ajustes().ignorados || '').split(/[,;\n]/)) {
+    const k = chaveTel(x);
+    if (k) bloqTel.add(k);
+  }
+  const bloqueado = (p) => bloqJid.has(p.destino) || bloqTel.has(chaveTel(p.telefone));
   let pessoas = [];
   if (c.publico === 'participantes' || c.publico === 'presencial') {
     const gs = c.publico === 'presencial' ? await todosGruposPresenciais() : (await listarGrupos({ novo: true })).filter(casaGrupo);
@@ -67,7 +82,7 @@ async function montarDestinos(c) {
   const vistos = new Set();
   return pessoas.filter((p) => {
     const k = chaveTel(p.telefone) || p.destino;
-    if (fora.has(k) || vistos.has(k)) return false;
+    if (fora.has(k) || vistos.has(k) || bloqueado(p)) return false;
     vistos.add(k);
     return true;
   });
